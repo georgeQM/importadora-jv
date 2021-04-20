@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
 
 @Component({
   selector: 'app-root',
@@ -9,19 +9,34 @@ export class AppComponent {
   title = 'Bienvenido a la pagina oficial de';
   public imagenes = [
     {
-      src: '../assets/Fotos/Banners-menu/banner_1'
+      image: '/assets/Fotos/Banners-menu/banner_1.png',
+      thumbImage: '/assets/Fotos/Banners-menu/banner_1.png',
+      alt: '',
+      title: ''
     },
     {
-      src: '../assets/Fotos/Banners-menu/banner_2'
+      image: '/assets/Fotos/Banners-menu/banner_2.png',
+      thumbImage: '/assets/Fotos/Banners-menu/banner_2.png',
+      alt: '',
+      title: ''
     },
     {
-      src: '../assets/Fotos/Banners-menu/banner_3'
+      image: '/assets/Fotos/Banners-menu/banner_3.png',
+      thumbImage: '/assets/Fotos/Banners-menu/banner_3.png',
+      alt: '',
+      title: ''
     },
     {
-      src: '../assets/Fotos/Banners-menu/banner_4'
+      image: '/assets/Fotos/Banners-menu/banner_4.png',
+      thumbImage: '/assets/Fotos/Banners-menu/banner_4.png',
+      alt: '',
+      title: ''
     },
     {
-      src: '../assets/Fotos/Banners-menu/banner_5'
+      image: '/assets/Fotos/Banners-menu/banner_5.png',
+      thumbImage: '/assets/Fotos/Banners-menu/banner_5.png',
+      alt: '',
+      title: ''
     }
   ];
 }
