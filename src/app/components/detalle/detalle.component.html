@@ -1,0 +1,22 @@
+<!-- <div class="mat-dialog-container"> -->
+<mat-dialog-content>
+    <button mat-icon-button class="close-button" [mat-dialog-close]="true">
+    <mat-icon class="close-icon" color="black">close</mat-icon>
+</button>
+
+    <div class="row center">
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 center animated fadeIn" style="background-color: white;">
+            <img src="{{ producto.foto }}" class="mx-auto" alt="" style="max-width: 100%; max-height: 100%; width: 400px; height: 400px;">
+        </div>
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 animated fadeIn">
+            <!-- <span>{{ producto.nombre }}</span> -->
+            <h1 mat-dialog-title class="letraviqua"><b>{{ producto.nombre }}</b></h1>
+            <div class="">
+                <span class="letraviqua" [innerHTML]="producto.descripcion">
+                    
+                </span>
+            </div>
+        </div>
+    </div>
+</mat-dialog-content>
+<!-- </div> -->

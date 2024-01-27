@@ -1,0 +1,13 @@
+footer {
+    position: unset;
+    bottom: 0px;
+    width: 100%;
+}
+
+@import url(https://fonts.googleapis.com/icon?family=Material+Icons);
+
+/* footer {
+    color: white;
+    position: fixed;
+    bottom: 0px;
+} */

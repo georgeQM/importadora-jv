@@ -1,0 +1,52 @@
+<!--     <ng-image-slider class="d-flex" [animationSpeed]="1" [imagePopup]="false" [infinite]="true" [images]="imagenes" [imageSize]="{width: '100%', height: '80%', space: 1}" [infinite]="true" [autoSlide]="{interval: 4, stopOnHover: false}"></ng-image-slider>
+ -->
+<!-- portada -->
+<div class="centrar" style="margin-bottom: 30px;">
+    <img src="../../assets/Fotos/Banners-menu/banner1.png" alt="" style="width: 100%; height: 100%;">
+</div>
+
+<div class="container">
+
+    <!-- categorias -->
+    <div class="row">
+        <h2><b>Categorías</b></h2>
+        <div class="col animated fadeIn pe-auto centrar" *ngFor="let categoria of categorias; let i = index">
+            <div class="card m-1 pointer borderFade centrar" style="width: 18rem;" (click)="setCategoria(categoria.id)">
+                <img src="{{ categoria.foto }}" style="width: 200px; height: 200px;" class="card-img-top mx-auto" alt="...">
+                <div class="card-body">
+                    <h3 class="card-title letraviqua">{{ categoria.nombre }}</h3>
+                    <p class="card-text"></p>
+                    <!-- <a class="btn btn-primary">Go somewhere</a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <!-- mision vision -->
+    <!-- <div class="container fadeIn" style="margin-bottom: 30px;">
+        <div class="row" style="font-size: 20px;">
+            <div class="col-6">
+                <h2>Misión</h2>
+                <div class="fondoGris">
+                    <span class="letrablanca">
+                        "Buscamos traer a la sociedad boliviana productos de calidad, a un precio accesible, 
+                        ofreciendo la distribucion de manera rápida, oportuna y responsable"
+                    </span>
+                </div>
+            </div>
+            <div class="col-6">
+                <h2>Visión</h2>
+                <div class="fondoGris">
+                    <span class="letrablanca">
+                        "Avanzar a ser una empresa de talla nacional, distribuyendo a sus clientes productos y soluciones oportunas, 
+                        con la mejor relación calidad-precio para hogar y riego"
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div> -->
+</div>

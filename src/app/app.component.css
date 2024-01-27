@@ -1,3 +1,21 @@
 .slider {
     padding-left: auto !important;
 }
+
+.fixed_header {
+    position: sticky;
+}
+
+
+/* footer {
+    position: static;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 25px;
+} */
+
+.bdrop {
+    background-color: white !important;
+    backdrop-filter: blur(4px);
+}

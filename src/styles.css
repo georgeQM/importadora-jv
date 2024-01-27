@@ -1,1 +1,89 @@
 /* You can add global styles to this file, and also import other style files */
+
+@import url(https://fonts.googleapis.com/icon?family=Material+Icons);
+.animated {
+    -webkit-animation-duration: 1s;
+    animation-duration: 1s;
+    -webkit-animation-fill-mode: both;
+    animation-fill-mode: both;
+}
+
+.fast {
+    -webkit-animation-duration: 0.4s;
+    animation-duration: 0.4s;
+    -webkit-animation-fill-mode: both;
+    animation-fill-mode: both;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.fondoTotal {
+    background-image: url(assets/Fotos/fondo.jpg) !important;
+}
+
+.borderFade:hover {
+    border: 1px solid black;
+}
+
+.pointer {
+    cursor: pointer;
+}
+
+.fadeIn {
+    animation-name: fadeIn;
+}
+
+.letrablanca {
+    color: white;
+    text-align: justify;
+}
+
+.letraDescripcion {
+    color: black;
+    text-align: left;
+}
+
+.letraviqua {
+    color: teal;
+}
+
+.centrar {
+    display: inline-block;
+    text-align: center !important;
+    justify-content: center !important;
+    align-items: center !important;
+    vertical-align: middle;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: Roboto, "Helvetica Neue", sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: Roboto, "Helvetica Neue", sans-serif;
+}
+
+footer {
+    position: static;
+    bottom: 0px;
+    width: 100%;
+}
