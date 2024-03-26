@@ -2,3 +2,12 @@
     background-color: white;
     overflow-y: auto !important;
 }
+
+.card {
+    z-index: 1;
+}
+
+.container-prods {
+    z-index: 1;
+    overflow: auto;
+}

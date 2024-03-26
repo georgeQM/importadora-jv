@@ -9,12 +9,14 @@
 </body>
 <footer></footer> -->
 
-<app-header class="fixed_header"></app-header>
-<div class="container-small">
-    <!-- fondo div img aqui -->
-    <router-outlet class=""></router-outlet>
+<div class="app-wrapper">
+    <app-header class="fixed_header"></app-header>
+    <div class="container">
+        <!-- fondo div img aqui -->
+        <router-outlet class=""></router-outlet>
+    </div>
+    <!-- <div class="container-fluid">
+        <app-body [imagenes]="imagenes"></app-body>
+    </div> -->
+    <app-footer class=""></app-footer>
 </div>
-<!-- <div class="container-fluid">
-    <app-body [imagenes]="imagenes"></app-body>
-</div> -->
-<app-footer class=""></app-footer>

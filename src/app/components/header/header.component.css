@@ -2,9 +2,21 @@
     position: fixed;
     top: 0px;
     width: inherit;
-    z-index: 2;
+    z-index: 3;
 }
 
 .bordeIcon:hover {
     border: 1px solid black;
+}
+
+.dropdown-menu {
+    z-index: 5;
+}
+
+.dropdown {
+    z-index: 5;
+}
+
+.nav-item {
+    z-index: 5;
 }

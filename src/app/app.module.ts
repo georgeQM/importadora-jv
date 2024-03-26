@@ -1,6 +1,6 @@
 import { BrowserModule } from '@angular/platform-browser';
 import { NgModule } from '@angular/core';
-import { NgImageSliderModule } from 'ng-image-slider';
+//import { NgImageSliderModule } from 'ng-image-slider';
 import { FormsModule } from '@angular/forms';
 
 //servicios
@@ -41,7 +41,7 @@ import { DetalleComponent } from './components/detalle/detalle.component';
   ],
   imports: [
     BrowserModule,
-    NgImageSliderModule,
+    //NgImageSliderModule,
     AppRoutingModule,
     FormsModule,
     BrowserAnimationsModule,

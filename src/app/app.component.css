@@ -3,7 +3,7 @@
 }
 
 .fixed_header {
-    position: sticky;
+    position: relative;
 }
 
 

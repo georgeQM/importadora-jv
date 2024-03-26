@@ -22,20 +22,18 @@
                     <a class="nav-link" href="#">Link</a>
                 </li> -->
                 <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle letrablanca" routerLinkActive="active" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    <a class="nav-link dropdown-toggle letrablanca" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                         Productos
                     </a>
-                    <ul class="dropdown-menu mx-auto m-1" aria-labelledby="navbarDropdown">
+                    <ul class="dropdown-menu mx-auto m-1" aria-labelledby="navbarDropdown" style="position: absolute;">
                         <li *ngFor="let categoria of categorias" class="dropdown-item">
                             <div class="row pointer" style="margin-right: 25px" (click)="setCategoria(categoria.id)">
-                                <!-- <a href="#" class="dropdown-item"> -->
                                 <div class="col-3">
                                     <img src="{{ categoria.foto }}" class="rounded-circle" style="width: 20px; height: 20px;" alt="">
                                 </div>
                                 <div class="col-9" style="text-align: left; padding-left: 0; margin-left: 0">
                                     <a class="">{{ categoria.nombre }}</a>
                                 </div>
-                                <!-- </a> -->
                             </div>
                         </li>
                     </ul>
@@ -57,7 +55,7 @@
                 <a href="https://www.facebook.com/distribuidorajv.sc" class="bordeIcon" target="_blank">
                     <img src="../../../assets/icons/facebook.png" style="width: 40px; height: 40px; margin: 5px;">
                 </a>
-                <a href="https://wa.me/59175013747" target="_blank">
+                <a href="https://wa.me/59171635250" target="_blank">
                     <img src="../../../assets/icons/whatsapp.png" class="bordeIcon" style="width: 40px; height: 40px; margin: 5px;">
                 </a>
             </ul>
