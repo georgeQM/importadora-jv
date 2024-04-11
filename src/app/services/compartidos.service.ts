@@ -685,7 +685,7 @@ export class CompartidosService {
       descripcion: '<b>DESCRIPCIÓN</b><br> Vedalage® Black es una manta líquida lista para usar a base de asfalto modificado con polímeros, lista para usar. Es un agente impermeabilizante que presenta excelentes características de elasticidad, flexibilidad y adherencia.<br><br> <b>BENEFICIOS</b><br> * Listo para usar;<br> * Fácil manejo y aplicación;<br> * Alta resistencia, elasticidad y flexibilidad;<br> * A base de agua, no es agresivo con el medio ambiente y se puede aplicar en interiores;<br> * Aplicación en frío, formando una membrana continua y sin costuras;<br> * Gran resistencia y durabilidad.<br><br> <b>USO</b><br> * Cubrir losas;<br> * Áreas frías (baño, cocina, balcón, balcón y área de lavado);<br> * Muros de contención (lado de tierra);<br> * Jardineras y babero;<br> * Saunas y cámaras frigoríficas;<br> * Canalones de hormigón;<br> * Paredes y suelos.'
     },
     {
-      nombre: 'Viaflex fita color alumínio (Fita Autoadesiva)',
+      nombre: 'Membrana asfaltica color alumínio (Fita Autoadesiva)',
       foto: '../../assets/Fotos/Productos/Impermeabilizantes/impermeabilizante_1.png',
       id_categoria: ['1'],
       id_subcategoria: '',
@@ -694,7 +694,7 @@ export class CompartidosService {
       descripcion: '<b>DESCRIPCIÓN</b><br> Viaflex Tape es una cinta impermeable autoadhesiva compuesta por una capa de adhesivo asfáltico, cubierta con una lámina de aluminio flexible y protegida por una película plástica. Material de fácil aplicación que brinda una solución inmediata para reparaciones, fugas e infiltraciones. <br><br> <b>BENEFICIOS</b><br> Aplicación rápida y sencilla. Impermeable y resistente al agua. Buena resistencia a la luz solar. Flexible. Adhesión a la mayoría de materiales utilizados en la construcción civil, como hormigón, mortero, ladrillos, tejas, aluminio, etc. No se necesitan herramientas especiales para la aplicación. <br><br> <b>USO</b><br> Azulejos (metálicos: fibrocemento y hormigón); Tapajuntas y canaletas de metal; Protección de tubería de PVC expuesta a la intemperie; Conductos de ventilación y aire acondicionado; Ángulos, furgonetas, carrocerías de maletero; Tienda de campaña; Cierre de superposiciones en un sistema encubierto. <br><br> <b>Tamaños:</b>   10cm   15cm   20cm   30cm   45cm   94cm',
     },
     {
-      nombre: 'Viaflex fita color teja (Fita Autoadesiva)',
+      nombre: 'Membrana asfaltica color teja (Fita Autoadesiva)',
       foto: '../../assets/Fotos/Productos/Impermeabilizantes/impermeabilizante_2.png',
       id_categoria: ['1'],
       id_subcategoria: '',
@@ -1120,15 +1120,49 @@ export class CompartidosService {
   private MARCAS = [
     {
       nombre: 'Viqua',
+      foto: '../../assets/Fotos/Marcas/viqua-logo.png',
       id: '1'
     },
     {
       nombre: 'Viapol',
+      foto: '../../assets/Fotos/Marcas/viapol-logo.png',
+
       id: '2'
     },
     {
       nombre: 'Plasbohn',
+      foto: '../../assets/Fotos/Marcas/plasbohn-logojpg.jpg',
       id: '3'
+    }
+  ];
+
+  private DESTACADOS = [
+    {
+      nombre: 'Membrana asfaltica color alumínio (Fita Autoadesiva)',
+      foto: '../../assets/Fotos/Productos/Impermeabilizantes/impermeabilizante_1.png',
+      id_categoria: ['1'],
+      id_subcategoria: '',
+      id_marca: '2',
+      id : '44',
+      descripcion: '<b>DESCRIPCIÓN</b><br> Viaflex Tape es una cinta impermeable autoadhesiva compuesta por una capa de adhesivo asfáltico, cubierta con una lámina de aluminio flexible y protegida por una película plástica. Material de fácil aplicación que brinda una solución inmediata para reparaciones, fugas e infiltraciones. <br><br> <b>BENEFICIOS</b><br> Aplicación rápida y sencilla. Impermeable y resistente al agua. Buena resistencia a la luz solar. Flexible. Adhesión a la mayoría de materiales utilizados en la construcción civil, como hormigón, mortero, ladrillos, tejas, aluminio, etc. No se necesitan herramientas especiales para la aplicación. <br><br> <b>USO</b><br> Azulejos (metálicos: fibrocemento y hormigón); Tapajuntas y canaletas de metal; Protección de tubería de PVC expuesta a la intemperie; Conductos de ventilación y aire acondicionado; Ángulos, furgonetas, carrocerías de maletero; Tienda de campaña; Cierre de superposiciones en un sistema encubierto. <br><br> <b>Tamaños:</b>   10cm   15cm   20cm   30cm   45cm   94cm',
+    },
+    {
+      nombre: 'Eco Primer',
+      foto: '../../assets/Fotos/Productos/Impermeabilizantes/impermeabilizante_5.jpg',
+      id_categoria: ['1'],
+      id_subcategoria: '',
+      id_marca: '2',
+      id : '105',
+      descripcion: '<b>DESCRIPCIÓN:</b><br>Ecoprimer es una imprimación para la unión de tapetes y cintas asfálticas al agua compuestas por asfaltos modificados y aditivos sin disolventes, con bajo contenido en compuestos orgánicos volátiles (COV), para aplicación en frío sobre hormigón, mortero, mampostería y superficies de fibra de vidrio. <br><br> <b>BENEFICIOS</b> <br>* Listo para usar;<br> * Fácil manejo y aplicación;<br> * Buena adherencia y alta resistencia.;<br> * No agresivo con el medio ambiente, se puede aplicar en interiores..<br><br> <b>USO</b><br> Ecoprimer se puede aplicar sobre concreto, mortero, mampostería, superficies de fibra de vidrio, como imprimación para:<br> * Pegado de mantas asfalticas y cintas autoadhesivas;<br> * Soluciones de asfalto moldeadas en el lugar.'
+    },
+    {
+      nombre: 'Viaplus 5000',
+      foto: '../../assets/Fotos/Productos/Impermeabilizantes/viaplus-5000-grande.png',
+      id_categoria: ['1'],
+      id_subcategoria: '',
+      id_marca: '2',
+      id : '108',
+      descripcion: '<b>DESCRIPCIÓN</b><br>Revestimiento impermeabilizante flexible, bicomponente a base de resinas elastoméricas y aditivos cementicios que, en su composición, dan como resultado una membrana polimérica modificada, con cemento de excelentes características de resistencia e impermeabilidad.<br><br> <b>ESPECIFICACIONES</b><br>* Temperatura mínima/máxima. de aplicación: 10°C a 35°C<br>* Intervalo mínimo entre capas: 4 a 8 horas<br><br> <b>BENEFICIOS</b><br>* Producto de fácil aplicación, con brocha o escoba de pelo.<br>* Excelente rendimiento de flexibilidad.<br>* Aplicado sobre superficies de hormigón, mampostería y mortero.<br>* No altera la potabilidad del agua, siendo atóxico e inodoro después del curado.<br>* Resistente a altas presiones hidrostáticas positivas.<br>* Sigue los movimientos estructurales y fisuras previstos en las Normas Brasileñas.<br><br><b>USO</b><br>Depósito de agua potable apoyado o elevado de hormigón. Utilizar como sistema dual Viaplus 1000 o Viaplus Top y Viaplus 5000 estructurado con tejido de poliéster Mantex.'
     }
   ];
 
@@ -1196,6 +1230,14 @@ export class CompartidosService {
 
   setCategorias(id): void {
     this.CATEGORIAS = id;
+  }
+
+  getDestacados(): any {
+    return this.DESTACADOS;
+  }
+
+  setDestacados(id): void {
+    this.DESTACADOS = id;
   }
 
   getProductos(): any[] {

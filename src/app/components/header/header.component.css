@@ -20,3 +20,25 @@
 .nav-item {
     z-index: 5;
 }
+
+.logo-container {
+    width: 80px; /* Tamaño del contenedor circular */
+    height: 80px; /* Tamaño del contenedor circular */
+    max-width: 80px; /* Tamaño máximo del contenedor circular */
+    max-height: 80px; /* Tamaño máximo del contenedor circular */
+    overflow: hidden; /* Para ocultar cualquier parte del logo que exceda el contenedor circular */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-link {
+    display: block; /* Convertir el enlace en un bloque para ocupar todo el contenedor */
+}
+
+.logo-img {
+    max-width: 100%; /* Ajustar el tamaño máximo de la imagen */
+    max-height: 100%; /* Ajustar el tamaño máximo de la imagen */
+    width: auto; /* Permitir que la anchura de la imagen se ajuste automáticamente */
+    height: auto; /* Permitir que la altura de la imagen se ajuste automáticamente */
+}
