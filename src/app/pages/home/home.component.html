@@ -4,16 +4,26 @@
 <!-- <div class="centrar" style="margin-bottom: 30px;">
     <img src="../../assets/Fotos/Banners-menu/banner1.png" alt="" style="width: 100%; height: 100%;">
 </div> -->
+<h1 style="display: none;">ImportadoraJV</h1>
+<h1 style="display: none;">Importadora JV</h1>
+<h1 style="display: none;">Impermeabilizante</h1>
+<h1 style="display: none;">Membrana asfaltica</h1>
+<h1 style="display: none;">Goteras</h1>
+<h1 style="display: none;">Bolivia</h1>
+<h1 style="display: none;">Viapol</h1>
+<h1 style="display: none;">Viqua</h1>
+<h1 style="display: none;">Plasbohn</h1>
+
 <div id="carouselBannerFade" class="carousel slide carousel-fade" data-bs-ride="carousel">
     <div class="carousel-inner">
       <div class="carousel-item active" data-bs-interval="3000">
-        <img src="../../assets/Fotos/Banners-menu/banner-1.png" class="d-block w-100" alt="...">
+        <img src="../../assets/Fotos/Banners-menu/banner-1.png" class="d-block max-width-100" alt="...">
       </div>
-      <div class="carousel-item" data-bs-interval="5000">
-        <img src="../../assets/Fotos/Banners-menu/banner-2.png" class="d-block w-100" alt="...">
+      <div class="carousel-item" data-bs-interval="3000">
+        <img src="../../assets/Fotos/Banners-menu/banner-2.png" class="d-block max-width-100" alt="...">
       </div>
-      <div class="carousel-item" data-bs-interval="5000">
-        <img src="../../assets/Fotos/Banners-menu/banner-3.png" class="d-block w-100" alt="...">
+      <div class="carousel-item" data-bs-interval="3000">
+        <img src="../../assets/Fotos/Banners-menu/banner-3.png" class="d-block max-width-100" alt="...">
       </div>
     </div>
     <button class="carousel-control-prev" type="button" data-bs-target="#carouselBannerFade" data-bs-slide="prev">
@@ -31,7 +41,7 @@
 <br>
 
 <div class="container">
-    <h1><b>Productos Destacados</b></h1>
+    <h3><b>Productos Destacados</b></h3>
     <div id="carouselDestacadosFade" class="carousel slide carousel-fade mt-2" data-bs-ride="carousel">
         <div class="row carousel-inner">
             <div *ngFor="let producto of destacados" style="padding-right: 2px; padding-left: 2px;" class="col-12 col-sm-12 col-md-6 col-lg-4 col-xl-4 animated fadeIn centrar">
@@ -51,9 +61,9 @@
     <br>
     <hr>
     <br>
-    
+
 <div class="container">
-    <h1 style=""><b>¿Quienes somos?</b></h1>
+    <h3 style=""><b>¿Quienes somos?</b></h3>
     <div class="container fadeIn m-1" style="margin-bottom: 30px;">
         <div class="row m-1" style="font-size: 20px; letter-spacing: 0.5px; line-height: 35px; padding: 10px">
             <div class="col-12 col-sm-12 col-md-6 col-md-6 col-lg-6 col-xl-6" style="padding: 10px;">
@@ -114,7 +124,7 @@
     <br> -->
    
     <div id="carouselMarcasFade" class="carousel slide carousel-fade mt-2" data-bs-ride="carousel">
-        <h1><b>Marcas</b></h1>
+        <h3><b>Marcas</b></h3>
         <div class="row carousel-inner">
             <div *ngFor="let marca of marcas" style="padding-right: 2px; padding-left: 2px;" class="col-3 col-sm-3 col-md-3 col-lg-3 col-xl-3 animated fadeIn mx-auto">
                     <img src="{{ marca.foto }}" class="card-img-top" alt="...">
