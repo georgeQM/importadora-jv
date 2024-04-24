@@ -5,6 +5,7 @@ import { Observable } from 'rxjs';
 import { promise } from 'protractor';
 import { MatDialog } from '@angular/material/dialog';
 import { DetalleComponent } from '../../components/detalle/detalle.component';
+import { Meta } from '@angular/platform-browser';
 
 
 
@@ -23,8 +24,15 @@ export class HomeComponent implements OnInit {
     private compartidos_service: CompartidosService,
     private route: ActivatedRoute,
     private router: Router,
-    public dialog: MatDialog
-    ) { }
+    public dialog: MatDialog,
+    private meta: Meta
+    ) { 
+      this.meta.updateTag({ name: 'Title', content: 'Importadora JV ImportadoraJV' });
+      this.meta.updateTag({ name: 'description', content: 'Somos una empresa boliviana con sede en Santa Cruz de la Sierra, fundada en el año 2008. Nos especializamos en la importación y distribución de productos principalmente brasileños de la más alta calidad' });
+      this.meta.updateTag({ name: 'keywords', content: 'impermeabilizante viapol viqua plasbohn membranas goteras grifos Bolivia Santa Cruz' });
+      this.meta.updateTag({ name: 'lang', content: 'es' });
+
+    }
 
   ngOnInit(): void {
     this.categorias = this.compartidos_service.getCategorias();

@@ -14,26 +14,28 @@
 <h1 style="display: none;">Viqua</h1>
 <h1 style="display: none;">Plasbohn</h1>
 
-<div id="carouselBannerFade" class="carousel slide carousel-fade" data-bs-ride="carousel">
-    <div class="carousel-inner">
-      <div class="carousel-item active" data-bs-interval="3000">
-        <img src="../../assets/Fotos/Banners-menu/banner-1.png" class="d-block max-width-100" alt="...">
-      </div>
-      <div class="carousel-item" data-bs-interval="3000">
-        <img src="../../assets/Fotos/Banners-menu/banner-2.png" class="d-block max-width-100" alt="...">
-      </div>
-      <div class="carousel-item" data-bs-interval="3000">
-        <img src="../../assets/Fotos/Banners-menu/banner-3.png" class="d-block max-width-100" alt="...">
-      </div>
+<div class="container">
+    <div id="carouselBannerFade" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active" data-bs-interval="3000">
+            <img src="../../assets/Fotos/Banners-menu/banner-1.png" class="d-block max-width-100" alt="...">
+          </div>
+          <div class="carousel-item" data-bs-interval="3000">
+            <img src="../../assets/Fotos/Banners-menu/banner-2.png" class="d-block max-width-100" alt="...">
+          </div>
+          <div class="carousel-item" data-bs-interval="3000">
+            <img src="../../assets/Fotos/Banners-menu/banner-3.png" class="d-block max-width-100" alt="...">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselBannerFade" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselBannerFade" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
     </div>
-    <button class="carousel-control-prev" type="button" data-bs-target="#carouselBannerFade" data-bs-slide="prev">
-      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-      <span class="visually-hidden">Previous</span>
-    </button>
-    <button class="carousel-control-next" type="button" data-bs-target="#carouselBannerFade" data-bs-slide="next">
-      <span class="carousel-control-next-icon" aria-hidden="true"></span>
-      <span class="visually-hidden">Next</span>
-    </button>
 </div>
 
 <br>
@@ -42,10 +44,10 @@
 
 <div class="container">
     <h3><b>Productos Destacados</b></h3>
-    <div id="carouselDestacadosFade" class="carousel slide carousel-fade mt-2" data-bs-ride="carousel">
-        <div class="row carousel-inner">
-            <div *ngFor="let producto of destacados" style="padding-right: 2px; padding-left: 2px;" class="col-12 col-sm-12 col-md-6 col-lg-4 col-xl-4 animated fadeIn centrar">
-                <div class="card m-1 borderFade pointer centrar" (click)="openDialog(producto)" data-bs-toggle="tooltip" data-bs-placement="right" title="" style="width: 18rem; height: 16rem;">
+    <div id="carouselDestacadosFade" class="" data-bs-ride="carousel">
+        <div class="row w-100 mx-auto">
+            <div *ngFor="let producto of destacados" style="padding-right: 2px; padding-left: 2px;" class="col-12 col-sm-12 col-md-6 col-lg-4 col-xl-4 active">
+                <div class="card m-1 borderFade pointer" (click)="openDialog(producto)" data-bs-toggle="tooltip" data-bs-placement="right" title="" style="width: 18rem; height: 16rem;">
                     <img src="{{ producto.foto }}" style="width: 150px; height: 150px;" class="card-img-top mx-auto" alt="...">
                     <div class="card-body">
                         <h3 class="card-title letraviqua ">{{ producto.nombre }}</h3>

@@ -67,18 +67,18 @@
         "serve": {
           "builder": "@angular-devkit/build-angular:dev-server",
           "options": {
-            "browserTarget": "importadorajv-page:build"
+            "buildTarget": "importadorajv-page:build"
           },
           "configurations": {
             "production": {
-              "browserTarget": "importadorajv-page:build:production"
+              "buildTarget": "importadorajv-page:build:production"
             }
           }
         },
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "browserTarget": "importadorajv-page:build"
+            "buildTarget": "importadorajv-page:build"
           }
         },
         "test": {
@@ -110,6 +110,69 @@
               "devServerTarget": "importadorajv-page:serve:production"
             }
           }
+        },
+        "server": {
+          "builder": "@angular-devkit/build-angular:server",
+          "options": {
+            "outputPath": "dist/importadorajv-page/server",
+            "main": "server.ts",
+            "tsConfig": "tsconfig.server.json",
+            "buildOptimizer": false,
+            "optimization": false,
+            "sourceMap": true,
+            "extractLicenses": false,
+            "vendorChunk": true
+          },
+          "configurations": {
+            "production": {
+              "buildOptimizer": true,
+              "outputHashing": "media",
+              "fileReplacements": [
+                {
+                  "replace": "src/environments/environment.ts",
+                  "with": "src/environments/environment.prod.ts"
+                }
+              ],
+              "optimization": true,
+              "sourceMap": false,
+              "extractLicenses": true,
+              "vendorChunk": false
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve-ssr": {
+          "builder": "@angular-devkit/build-angular:ssr-dev-server",
+          "configurations": {
+            "development": {
+              "browserTarget": "importadorajv-page:build:development",
+              "serverTarget": "importadorajv-page:server:development"
+            },
+            "production": {
+              "browserTarget": "importadorajv-page:build:production",
+              "serverTarget": "importadorajv-page:server:production"
+            }
+          },
+          "defaultConfiguration": "development"
+        },
+        "prerender": {
+          "builder": "@angular-devkit/build-angular:prerender",
+          "options": {
+            "routes": [
+              "/"
+            ]
+          },
+          "configurations": {
+            "production": {
+              "browserTarget": "importadorajv-page:build:production",
+              "serverTarget": "importadorajv-page:server:production"
+            },
+            "development": {
+              "browserTarget": "importadorajv-page:build:development",
+              "serverTarget": "importadorajv-page:server:development"
+            }
+          },
+          "defaultConfiguration": "production"
         }
       }
     }

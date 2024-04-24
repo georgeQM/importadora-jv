@@ -1,4 +1,4 @@
-import { BrowserModule } from '@angular/platform-browser';
+import { BrowserModule, provideClientHydration } from '@angular/platform-browser';
 import { NgModule } from '@angular/core';
 //import { NgImageSliderModule } from 'ng-image-slider';
 import { FormsModule } from '@angular/forms';
@@ -27,7 +27,6 @@ import { MatDialogModule, MAT_DIALOG_DEFAULT_OPTIONS } from '@angular/material/d
 import { Overlay } from '@angular/cdk/overlay';
 import { DetalleComponent } from './components/detalle/detalle.component';
 
-
 @NgModule({
   declarations: [
     AppComponent,
@@ -51,8 +50,10 @@ import { DetalleComponent } from './components/detalle/detalle.component';
   ],
   providers: [
     CompartidosService,
-    {provide: MAT_DIALOG_DEFAULT_OPTIONS, useValue: {hasBackdrop: false}}
+    {provide: MAT_DIALOG_DEFAULT_OPTIONS, useValue: {hasBackdrop: false}},
+    provideClientHydration()
   ],
   bootstrap: [AppComponent]
 })
-export class AppModule { }
+export class AppModule {
+}

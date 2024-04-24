@@ -1163,6 +1163,24 @@ export class CompartidosService {
       id_marca: '2',
       id : '108',
       descripcion: '<b>DESCRIPCIÓN</b><br>Revestimiento impermeabilizante flexible, bicomponente a base de resinas elastoméricas y aditivos cementicios que, en su composición, dan como resultado una membrana polimérica modificada, con cemento de excelentes características de resistencia e impermeabilidad.<br><br> <b>ESPECIFICACIONES</b><br>* Temperatura mínima/máxima. de aplicación: 10°C a 35°C<br>* Intervalo mínimo entre capas: 4 a 8 horas<br><br> <b>BENEFICIOS</b><br>* Producto de fácil aplicación, con brocha o escoba de pelo.<br>* Excelente rendimiento de flexibilidad.<br>* Aplicado sobre superficies de hormigón, mampostería y mortero.<br>* No altera la potabilidad del agua, siendo atóxico e inodoro después del curado.<br>* Resistente a altas presiones hidrostáticas positivas.<br>* Sigue los movimientos estructurales y fisuras previstos en las Normas Brasileñas.<br><br><b>USO</b><br>Depósito de agua potable apoyado o elevado de hormigón. Utilizar como sistema dual Viaplus 1000 o Viaplus Top y Viaplus 5000 estructurado con tejido de poliéster Mantex.'
+    },
+    {
+      nombre: 'Viaplus 1000',
+      foto: '../../assets/Fotos/Productos/Impermeabilizantes/viaplus-1000-grande.png',
+      id_categoria: ['1'],
+      id_subcategoria: '',
+      id_marca: '2',
+      id : '107',
+      descripcion: '<b>DESCRIPCIÓN</b><br> Mortero impermeabilizante semiflexible, bicomponente (A+B), a base de cementos especiales, aditivos minerales y polímeros con excelentes características impermeabilizantes.<br><br> <b>ESPECIFICACIONES</b><br>* Temperatura mínima/máxima. de aplicación: 10°C a 35°C<br>* Intervalo mínimo entre capas: 2 a 6 horas<br><br> <b>BENEFICIOS</b><br>* Resistente a altas presiones hidrostáticas, tanto positivas como negativas.<br>* Soporta hasta 60 metros de columna de agua (m.c.a.).<br>* Exhibe una excelente adherencia y resistencia mecánica.<br>*No altera la potabilidad del agua, siendo atóxico e inodoro.<br>* Producto de aplicación sencilla, con brocha o cepillo de cerdas.<br>* Aplicable sobre superficies de concreto, albañilería y mortero.<br>* Permite el asentamiento directo de revestimientos sin necesidad de protección mecánica en el caso de baños, cocinas y lavanderías sin cota.<br><br><b>USO</b><br>* Impermeabilización de subsuelos, cortinas, pozos de ascensores<br>* Muros de contención de concreto, cimientos, zapatas, pilares, paredes internas y externas<br>* Áreas húmedas y susceptibles de humedad en contacto con el suelo, como baños, cocinas, lavanderías, áreas de servicio y tocadores<br>* Depósito de agua potable enterrado<br>* Sauna húmeda<br>* Estructuras sujetas a infiltración del nivel freático<br>* Sistema dual Viaplus 1000 y Viaplus 7000 o Viaplus 5000 estructurado con tela de poliéster Mantex para depósito de agua potable apoyado y elevado<br>* Sistema dual Viaplus 1000 y Viaplus 7000 para piscinas de concreto enterradas/espejos de agua enterrados'
+    },
+    {
+      nombre: 'Membrana asfaltica líquida (VedalagePreto)',
+      foto: '../../assets/Fotos/Productos/Impermeabilizantes/impermeabilizante_4.jpg',
+      id_categoria: ['1'],
+      id_subcategoria: '',
+      id_marca: '2',
+      id : '43',
+      descripcion: '<b>DESCRIPCIÓN</b><br> Vedalage® Black es una manta líquida lista para usar a base de asfalto modificado con polímeros, lista para usar. Es un agente impermeabilizante que presenta excelentes características de elasticidad, flexibilidad y adherencia.<br><br> <b>BENEFICIOS</b><br> * Listo para usar;<br> * Fácil manejo y aplicación;<br> * Alta resistencia, elasticidad y flexibilidad;<br> * A base de agua, no es agresivo con el medio ambiente y se puede aplicar en interiores;<br> * Aplicación en frío, formando una membrana continua y sin costuras;<br> * Gran resistencia y durabilidad.<br><br> <b>USO</b><br> * Cubrir losas;<br> * Áreas frías (baño, cocina, balcón, balcón y área de lavado);<br> * Muros de contención (lado de tierra);<br> * Jardineras y babero;<br> * Saunas y cámaras frigoríficas;<br> * Canalones de hormigón;<br> * Paredes y suelos.'
     }
   ];
 
