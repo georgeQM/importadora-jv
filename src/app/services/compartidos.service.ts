@@ -95,7 +95,7 @@ export class CompartidosService {
       descripcion: '',
     },
     {
-      nombre: 'Hidropistola ajustable 1/2',
+      nombre: 'Hidropistola Ajustable 1/2',
       foto: '../../assets/Fotos/Productos/Jardin/jardin-2.jpg',
       id_categoria: ['4'],
       id_subcategoria: '',
@@ -122,7 +122,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Acople rápido 1/2',
+      nombre: 'Acople Rápido 1/2',
       foto: '../../assets/Fotos/Productos/Jardin/jardin-5.jpg',
       id_categoria: ['4'],
       id_subcategoria: '',
@@ -140,7 +140,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Union de manguera 1/2',
+      nombre: 'Union de Manguera 1/2',
       foto: '../../assets/Fotos/Productos/Jardin/jardin-7.jpg',
       id_categoria: ['4'],
       id_subcategoria: '',
@@ -149,7 +149,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Top flex verde con puntero',
+      nombre: 'Top Flex Verde con Puntero',
       foto: '../../assets/Fotos/Productos/Jardin/jardin-8.jpg',
       id_categoria: ['4'],
       id_subcategoria: '',
@@ -158,7 +158,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Grifo de mesa Blanc pico móvil para cocina',
+      nombre: 'Grifo de Mesa Blanc Pico Móvil para Cocina',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_1.jpg',
       id_categoria: ['2'],
       id_subcategoria: '',
@@ -168,7 +168,7 @@ export class CompartidosService {
 
     },
     {
-      nombre: 'Grifo de pared Blanc pico móvil para cocina',
+      nombre: 'Grifo de pared Blanc Pico Móvil para Cocina',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_28.jpg',
       id_categoria: ['2'],
       id_subcategoria: '',
@@ -178,7 +178,7 @@ export class CompartidosService {
 
     },
     {
-      nombre: 'Grifo de pared pico alto móvil para cocina',
+      nombre: 'Grifo de Pared pico Alto Móvil para Cocina',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_2.jpg',
       id_categoria: ['2'],
       id_subcategoria: '',
@@ -187,7 +187,7 @@ export class CompartidosService {
       descripcion: '<b>Accionamiento:</b> Mecanismo de cierre cerámico de 1/4 de vuelta, asegurando un cierre rápido y perfecto con menor esfuerzo. <br> <b>Aireador:</b> Garantizando un 50% de ahorro de agua, evita salpicaduras y proporciona comodidad para las manos con un chorro suave. <br> <b>Pico giratorio:</b> Permite rotar el producto y utilizarlo en un fregadero de dos lavabos o para la limpieza del lugar, facilitando su manipulación diaria. <br> <b>Conexión de entrada:</b> de ½” y ¾”. <br> <b>Opciones de color:</b> blanco y cromo.'
     },
     {
-      nombre: 'Grifo de pared pico largo móvil para cocina',
+      nombre: 'Grifo de Pared Pico Largo Móvil para Cocina',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_3.jpg',
       id_categoria: ['2'],
       id_subcategoria: '',
@@ -196,7 +196,7 @@ export class CompartidosService {
       descripcion: '<b>Accionamiento:</b> Mecanismo de cierre cerámico de 1/4 de vuelta, asegurando un cierre rápido y perfecto con menor esfuerzo. <br> <b>Aireador:</b> Garantizando un 50% de ahorro de agua, evita salpicaduras y proporciona comodidad para las manos con un chorro suave. <br> <b>Pico giratorio:</b> Permite rotar el producto y utilizarlo en un fregadero de dos lavabos o para la limpieza del lugar, facilitando su manipulación diaria. <br> <b>Conexión de entrada:</b> de ½” y ¾”. <br> <b>Opciones de color:</b> blanco y cromo.'
     },
     {
-      nombre: 'Grifo de pared pico horizontal móvil para cocina',
+      nombre: 'Grifo de Pared Pico Horizontal Móvil para Cocina',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_19.jpg',
       id_categoria: ['2'],
       id_subcategoria: '',
@@ -205,7 +205,7 @@ export class CompartidosService {
       descripcion: '<b>Accionamiento:</b> Mecanismo de cierre cerámico de 1/4 de vuelta, asegurando un cierre rápido y perfecto con menor esfuerzo. <br> <b>Aireador:</b> Garantizando un 50% de ahorro de agua, evita salpicaduras y proporciona comodidad para las manos con un chorro suave. <br> <b>Pico giratorio:</b> Permite rotar el producto y utilizarlo en un fregadero de dos lavabos o para la limpieza del lugar, facilitando su manipulación diaria. <br> <b>Conexión de entrada:</b> de ½” y ¾”. <br> <b>Opciones de color:</b> blanco y cromo.'
     },
     {
-      nombre: 'Grifo de mesa con pico móvil para cocina',
+      nombre: 'Grifo de Mesa con Pico Móvil para Cocina',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_25.jpg',
       id_categoria: ['2'],
       id_subcategoria: '',
@@ -214,7 +214,7 @@ export class CompartidosService {
       descripcion: '<b>Accionamiento:</b> Mecanismo de cierre cerámico de 1/4 de vuelta, asegurando un cierre rápido y perfecto con menor esfuerzo. <br> <b>Aireador:</b> Garantizando un 50% de ahorro de agua, evita salpicaduras y proporciona comodidad para las manos con un chorro suave. <br> <b>Pico giratorio:</b> Permite rotar el producto y utilizarlo en un fregadero de dos lavabos o para la limpieza del lugar, facilitando su manipulación diaria. <br> <b>Conexión de entrada:</b> de ½” y ¾”. <br> <b>Opciones de color:</b> blanco y cromo.'
     },
     {
-      nombre: 'Grifo para lavamanos pico alto móvil',
+      nombre: 'Grifo para Lavamanos Pico Alto Móvil',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_4.jpg',
       id_categoria: ['8'],
       id_subcategoria: '',
@@ -223,7 +223,7 @@ export class CompartidosService {
       descripcion: '<b>Funcionamiento:</b> Accionamiento giratorio con 3 vedas para garantizar una perfecta estanqueidad y fácil manejo. <br> <b>Aireador:</b> El aireador, además de garantizar un ahorro de agua del 50%, evita salpicaduras y proporciona comodidad para las manos con chorro suave. <br> <b>Caño goratorio:</b> Permite que el producto tenga rotación y pueda ser usado en el fregadero de dos cubas o para higienización del local, facilitando su manejo en el día a día.'
     },
     {
-      nombre: 'Grifo para lavamanos',
+      nombre: 'Grifo para Lavamanos',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_21.jpg',
       id_categoria: ['8'],
       id_subcategoria: '',
@@ -232,7 +232,7 @@ export class CompartidosService {
       descripcion: '<b>Funcionamiento:</b> Accionamiento giratorio con 3 vedas para garantizar una perfecta estanqueidad y fácil manejo. <br> <b>Aireador:</b> El aireador, además de garantizar un ahorro de agua del 50%, evita salpicaduras y proporciona comodidad para las manos con chorro suave.'
     },
     {
-      nombre: 'Grifo de lavanderia doble para lavadora',
+      nombre: 'Grifo de Lavanderia Doble para Lavadora',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_17.jpg',
       id_categoria: ['9'],
       id_subcategoria: '',
@@ -241,7 +241,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Grifo de lavanderia de 10cm',
+      nombre: 'Grifo de Lavanderia de 10cm',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_26.jpg',
       id_categoria: ['9'],
       id_subcategoria: '',
@@ -250,7 +250,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Grifo de lavanderia de 15cm',
+      nombre: 'Grifo de Lavanderia de 15cm',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_27.jpg',
       id_categoria: ['9'],
       id_subcategoria: '',
@@ -259,7 +259,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Grifo de pared Allure pico alto móvil Blanco para cocina',
+      nombre: 'Grifo de Pared Allure Pico Alto Móvil Blanco para Cocina',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_7.jpg',
       id_categoria: ['2'],
       id_subcategoria: '',
@@ -268,7 +268,7 @@ export class CompartidosService {
       descripcion: '<b>Funcionamiento:</b> Accionamiento 1/4 de vuelta, garantizando con menor esfuerzo el perfecto cierre del grifo. <br> <b>Aireador:</b> El aireador, además de garantizar un ahorro de agua del 70%, evita salpicaduras y proporciona comodidad para las manos con chorro suave. <br> <b>Caño goratorio:</b> Permite que el producto tenga rotación y pueda ser usado en el fregadero de dos cubas o para higienización del local, facilitando su manejo en el día a día.'
     },
     {
-      nombre: 'Grifo de pared Allure pico alto móvil Cromado para cocina',
+      nombre: 'Grifo de pared Allure Pico Alto Móvil Cromado para Cocina',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_29.jpg',
       id_categoria: ['2'],
       id_subcategoria: '',
@@ -277,7 +277,7 @@ export class CompartidosService {
       descripcion: '<b>Funcionamiento:</b> Accionamiento 1/4 de vuelta, garantizando con menor esfuerzo el perfecto cierre del grifo. <br> <b>Aireador:</b> El aireador, además de garantizar un ahorro de agua del 70%, evita salpicaduras y proporciona comodidad para las manos con chorro suave. <br> <b>Caño goratorio:</b> Permite que el producto tenga rotación y pueda ser usado en el fregadero de dos cubas o para higienización del local, facilitando su manejo en el día a día.'
     },
     {
-      nombre: 'Grifo de mesa Allure pico alto móvil Blanco para cocina',
+      nombre: 'Grifo de Mesa Allure Pico Alto Móvil Blanco para Cocina',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_8.jpg',
       id_categoria: ['2'],
       id_subcategoria: '',
@@ -287,7 +287,7 @@ export class CompartidosService {
 
     },
     {
-      nombre: 'Grifo de mesa Allure pico alto móvil Cromado para cocina',
+      nombre: 'Grifo de Mesa Allure Pico Alto Móvil Cromado para Cocina',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_30.jpg',
       id_categoria: ['2'],
       id_subcategoria: '',
@@ -297,7 +297,7 @@ export class CompartidosService {
 
     },
     {
-      nombre: 'Grifo Allure pico móvil Blanco para lavamanos',
+      nombre: 'Grifo Allure Pico Móvil Blanco para Lavamanos',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_31.jpg',
       id_categoria: ['8'],
       id_subcategoria: '',
@@ -306,7 +306,7 @@ export class CompartidosService {
       descripcion: '<b>Funcionamiento:</b> Accionamiento 1/4 de vuelta, garantizando con menor esfuerzo el perfecto cierre del grifo. <br> <b>Aireador:</b> El aireador, además de garantizar un ahorro de agua del 70%, evita salpicaduras y proporciona comodidad para las manos con chorro suave. <br> <b>Caño goratorio:</b> Permite que el producto tenga rotación y pueda ser usado en el fregadero de dos cubas o para higienización del local, facilitando su manejo en el día a día.'
     },
     {
-      nombre: 'Grifo Allure pico móvil Cromado para lavamanos',
+      nombre: 'Grifo Allure Pico Móvil Cromado para Lavamanos',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_32.jpg',
       id_categoria: ['8'],
       id_subcategoria: '',
@@ -315,7 +315,7 @@ export class CompartidosService {
       descripcion: '<b>Funcionamiento:</b> Accionamiento 1/4 de vuelta, garantizando con menor esfuerzo el perfecto cierre del grifo. <br> <b>Aireador:</b> El aireador, además de garantizar un ahorro de agua del 70%, evita salpicaduras y proporciona comodidad para las manos con chorro suave. <br> <b>Caño goratorio:</b> Permite que el producto tenga rotación y pueda ser usado en el fregadero de dos cubas o para higienización del local, facilitando su manejo en el día a día.'
     },
     {
-      nombre: 'Grifo de pared Allure Decore pico móvil para cocina - Negro',
+      nombre: 'Grifo de Pared Allure Decore Pico Móvil para Cocina - Negro',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_9.png',
       id_categoria: ['2'],
       id_subcategoria: '',
@@ -324,7 +324,7 @@ export class CompartidosService {
       descripcion: '<b>Activación:</b> Activación 1/4 de vuelta, asegurando un perfecto cierre del grifo con menor esfuerzo. <br> <b>Aireador:</b> El aireador, además de garantizar un 50% de ahorro de agua, evita salpicaduras y proporciona comodidad para las manos con un suave chorro. <br> <b>Caño giratorio:</b> Permite rotar el producto y utilizarlo en un fregadero de dos lavabos o para la limpieza del local, facilitando su manipulación diaria.'
     },
     {
-      nombre: 'Grifo de pared Allure Decore pico móvil para cocina - Ceniza',
+      nombre: 'Grifo de Pared Allure Decore Pico Móvil para Cocina - Ceniza',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_33.png',
       id_categoria: ['2'],
       id_subcategoria: '',
@@ -333,7 +333,7 @@ export class CompartidosService {
       descripcion: '<b>Activación:</b> Activación 1/4 de vuelta, asegurando un perfecto cierre del grifo con menor esfuerzo. <br> <b>Aireador:</b> El aireador, además de garantizar un 50% de ahorro de agua, evita salpicaduras y proporciona comodidad para las manos con un suave chorro. <br> <b>Caño giratorio:</b> Permite rotar el producto y utilizarlo en un fregadero de dos lavabos o para la limpieza del local, facilitando su manipulación diaria.'
     },
     {
-      nombre: 'Grifo de mesa Allure Decore pico móvil para cocina - Negro',
+      nombre: 'Grifo de Mesa Allure Decore Pico Móvil para Cocina - Negro',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_10.png',
       id_categoria: ['2'],
       id_subcategoria: '',
@@ -342,7 +342,7 @@ export class CompartidosService {
       descripcion: '<b>Activación:</b> Activación 1/4 de vuelta, asegurando un perfecto cierre del grifo con menor esfuerzo. <br> <b>Aireador:</b> El aireador, además de garantizar un 50% de ahorro de agua, evita salpicaduras y proporciona comodidad para las manos con un suave chorro. <br> <b>Caño giratorio:</b> Permite rotar el producto y utilizarlo en un fregadero de dos lavabos o para la limpieza del local, facilitando su manipulación diaria.'
     },
     {
-      nombre: 'Grifo de mesa Allure Decore pico móvil para cocina - Ceniza',
+      nombre: 'Grifo de Mesa Allure Decore Pico Móvil para Cocina - Ceniza',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_34.png',
       id_categoria: ['2'],
       id_subcategoria: '',
@@ -351,7 +351,7 @@ export class CompartidosService {
       descripcion: '<b>Activación:</b> Activación 1/4 de vuelta, asegurando un perfecto cierre del grifo con menor esfuerzo. <br> <b>Aireador:</b> El aireador, además de garantizar un 50% de ahorro de agua, evita salpicaduras y proporciona comodidad para las manos con un suave chorro. <br> <b>Caño giratorio:</b> Permite rotar el producto y utilizarlo en un fregadero de dos lavabos o para la limpieza del local, facilitando su manipulación diaria.'
     },
     {
-      nombre: 'Grifo Allure Decore pico móvil para lavamano - Negro',
+      nombre: 'Grifo Allure Decore Pico Móvil para Lavamano - Negro',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_35.png',
       id_categoria: ['8'],
       id_subcategoria: '',
@@ -360,7 +360,7 @@ export class CompartidosService {
       descripcion: '<b>Activación:</b> Activación 1/4 de vuelta, asegurando un perfecto cierre del grifo con menor esfuerzo. <br> <b>Aireador:</b> El aireador, además de garantizar un 50% de ahorro de agua, evita salpicaduras y proporciona comodidad para las manos con un suave chorro. <br> <b>Caño giratorio:</b> Permite rotar el producto y utilizarlo en un fregadero de dos lavabos o para la limpieza del local, facilitando su manipulación diaria.'
     },
     {
-      nombre: 'Grifo Allure Decore pico móvil para lavamano - Ceniza',
+      nombre: 'Grifo Allure Decore Pico Móvil para Lavamano - Ceniza',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_36.png',
       id_categoria: ['8'],
       id_subcategoria: '',
@@ -369,7 +369,7 @@ export class CompartidosService {
       descripcion: '<b>Activación:</b> Activación 1/4 de vuelta, asegurando un perfecto cierre del grifo con menor esfuerzo. <br> <b>Aireador:</b> El aireador, además de garantizar un 50% de ahorro de agua, evita salpicaduras y proporciona comodidad para las manos con un suave chorro. <br> <b>Caño giratorio:</b> Permite rotar el producto y utilizarlo en un fregadero de dos lavabos o para la limpieza del local, facilitando su manipulación diaria.'
     },
     {
-      nombre: 'Grifo de pared Fienza pico móvil para cocina Blanco',
+      nombre: 'Grifo de Pared Fienza Pico Móvil para Cocina Blanco',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_37.jpg',
       id_categoria: ['2'],
       id_subcategoria: '',
@@ -379,7 +379,7 @@ export class CompartidosService {
 
     },
     {
-      nombre: 'Grifo de pared Fienza pico móvil para cocina Cromado',
+      nombre: 'Grifo de Pared Fienza Pico Móvil para Cocina Cromado',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_38.jpg',
       id_categoria: ['2'],
       id_subcategoria: '',
@@ -389,7 +389,7 @@ export class CompartidosService {
 
     },
     {
-      nombre: 'Grifo de mesa Fienza pico móvil para cocina Blanco',
+      nombre: 'Grifo de Mesa Fienza Pico Móvil para Cocina Blanco',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_39.jpg',
       id_categoria: ['2'],
       id_subcategoria: '',
@@ -399,7 +399,7 @@ export class CompartidosService {
 
     },
     {
-      nombre: 'Grifo de mesa Fienza pico móvil para cocina Cromado',
+      nombre: 'Grifo de mesa Fienza Pico Móvil para Cocina Cromado',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_40.jpg',
       id_categoria: ['2'],
       id_subcategoria: '',
@@ -409,7 +409,7 @@ export class CompartidosService {
 
     },
     {
-      nombre: 'Grifo Fienza pico móvil para lavamano Blanco',
+      nombre: 'Grifo Fienza Pico Móvil para Lavamano Blanco',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_41.jpg',
       id_categoria: ['8'],
       id_subcategoria: '',
@@ -418,7 +418,7 @@ export class CompartidosService {
       descripcion: '<b>Activación:</b> Activación 1/4 de vuelta, asegurando un perfecto cierre del grifo con menor esfuerzo. <br> <b>Aireador:</b> El aireador, además de garantizar un 70% de ahorro de agua, evita salpicaduras y proporciona comodidad para las manos con un suave chorro. <br> <b>Caño giratorio:</b> Permite rotar el producto y utilizarlo en un fregadero de dos lavabos o para la limpieza del local, facilitando su manipulación diaria.'
     },
     {
-      nombre: 'Grifo Fienza pico móvil para lavamano Cromado',
+      nombre: 'Grifo Fienza Pico Móvil para Lavamano Cromado',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_42.jpg',
       id_categoria: ['8'],
       id_subcategoria: '',
@@ -427,7 +427,7 @@ export class CompartidosService {
       descripcion: '<b>Activación:</b> Activación 1/4 de vuelta, asegurando un perfecto cierre del grifo con menor esfuerzo. <br> <b>Aireador:</b> El aireador, además de garantizar un 70% de ahorro de agua, evita salpicaduras y proporciona comodidad para las manos con un suave chorro. <br> <b>Caño giratorio:</b> Permite rotar el producto y utilizarlo en un fregadero de dos lavabos o para la limpieza del local, facilitando su manipulación diaria.'
     },
     {
-      nombre: 'Grifo de pared Fienza Cristal pico móvil para cocina Blanco',
+      nombre: 'Grifo de Pared Fienza Cristal Pico Móvil para Cocina Blanco',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_6.jpg',
       id_categoria: ['2'],
       id_subcategoria: '',
@@ -437,7 +437,7 @@ export class CompartidosService {
 
     },
     {
-      nombre: 'Grifo de pared Fienza Cristal pico móvil para cocina Cromado',
+      nombre: 'Grifo de Pared Fienza Cristal Pico Móvil para Cocina Cromado',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_43.jpg',
       id_categoria: ['2'],
       id_subcategoria: '',
@@ -447,7 +447,7 @@ export class CompartidosService {
 
     },
     {
-      nombre: 'Grifo de mesa Fienza Cristal pico móvil para cocina Blanco',
+      nombre: 'Grifo de Mesa Fienza Cristal Pico Móvil para Cocina Blanco',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_5.jpg',
       id_categoria: ['2'],
       id_subcategoria: '',
@@ -457,7 +457,7 @@ export class CompartidosService {
 
     },
     {
-      nombre: 'Grifo de mesa Fienza Cristal pico móvil para cocina Cromado',
+      nombre: 'Grifo de Mesa Fienza Cristal Pico Móvil para Cocina Cromado',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_44.jpg',
       id_categoria: ['2'],
       id_subcategoria: '',
@@ -467,7 +467,7 @@ export class CompartidosService {
 
     },
     {
-      nombre: 'Grifo Fienza Cristal pico alto para lavamano Blanco',//
+      nombre: 'Grifo Fienza Cristal Pico Alto para Lavamano Blanco',//
       foto: '../../assets/Fotos/Productos/Grifos/grifo_45.jpg',
       id_categoria: ['8'],
       id_subcategoria: '',
@@ -477,7 +477,7 @@ export class CompartidosService {
 
     },
     {
-      nombre: 'Grifo Fienza Cristal pico alto para lavamano Cromado',
+      nombre: 'Grifo Fienza Cristal Pico Alto para Lavamano Cromado',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_46.jpg',
       id_categoria: ['8'],
       id_subcategoria: '',
@@ -514,7 +514,7 @@ export class CompartidosService {
       descripcion: ''
     }, */
     {
-      nombre: 'Grifo con filtro cromado',
+      nombre: 'Grifo con Filtro Cromado',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_18.jpg',
       id_categoria: ['7'],
       id_subcategoria: '',
@@ -523,7 +523,7 @@ export class CompartidosService {
       descripcion: 'Los Purificadores de Víqua aportan más salud, bienestar y calidad al hogar. Su triple sistema de filtración hace que el proceso de depuración sea eficaz. <br> <br> <b>Accionamiento:</b> Accionamiento rotativo con 3 juntas para garantizar una perfecta estanqueidad y un fácil manejo. <br> <b>Aireador:</b> El aireador, además de garantizar un 50% de ahorro de agua, evita salpicaduras y proporciona comodidad para las manos con un suave chorro. <br> <b>Caño giratorio:</b> Permite rotar el producto y utilizarlo en un fregadero de dos lavabos o para la limpieza del local, facilitando su manipulación diaria.'
     },
     {
-      nombre: 'Grifo con filtro blanco',
+      nombre: 'Grifo con Filtro Blanco',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_20.jpg',
       id_categoria: ['7'],
       id_subcategoria: '',
@@ -533,7 +533,7 @@ export class CompartidosService {
 
     },
     {
-      nombre: 'Grifo de jardin',
+      nombre: 'Grifo de Jardin',
       foto: '../../assets/Fotos/Productos/Grifos/grifo_22.jpg',
       id_categoria: ['4'],
       id_subcategoria: '',
@@ -542,7 +542,7 @@ export class CompartidosService {
       descripcion: 'La Grifería Víqua Garden tiene un diseño práctico y atemporal, lo que la hace perfecta para instalar en todos los ambientes. Con volante en cruz, garantiza firmeza y precisión a la hora de abrir y cerrar el producto. Fabricado en ABS, un plástico de ingeniería que tiene excelentes propiedades como alto brillo, durabilidad y resistencia al impacto. <br> <br> <b>Accionamiento:</b> Accionamiento rotativo con 3 juntas para garantizar una perfecta estanqueidad y un fácil manejo.'
     },
     {
-      nombre: 'Ducha electrica 4T',
+      nombre: 'Ducha Electrica 4T',
       foto: '../../assets/Fotos/Productos/Accesorios/accesorio_4.jpg',
       id_categoria: ['8'],
       id_subcategoria: '',
@@ -551,7 +551,7 @@ export class CompartidosService {
       descripcion: 'La ducha eléctrica 4T es la más potente de la categoría, con hasta 7700W. La resistencia de la ducha está revestida de aluminio y cromo, lo que proporciona una mayor seguridad y evita la oxidación del producto.'
     },
     {
-      nombre: 'Resistencia ducha electrica',
+      nombre: 'Resistencia Ducha Electrica',
       foto: '../../assets/Fotos/Productos/Accesorios/accesorio_5.jpg',
       id_categoria: ['8'],
       id_subcategoria: '',
@@ -568,7 +568,7 @@ export class CompartidosService {
       id : '28',
       descripcion: '<b>Activación:</b> Activación 1/4 de vuelta, asegurando un perfecto cierre del grifo con menor esfuerzo.'
     },{
-      nombre: 'Ducha fria',
+      nombre: 'Ducha Fria',
       foto: '../../assets/Fotos/Productos/Accesorios/accesorio_3.jpg',
       id_categoria: ['8'],
       id_subcategoria: '',
@@ -577,7 +577,7 @@ export class CompartidosService {
       descripcion: 'La ducha fría Víqua está indicada para su instalación en baños o zonas exteriores que utilicen agua fría (sin instalación eléctrica para calentar agua).'
     },
     {
-      nombre: 'Asiento para inodoro',
+      nombre: 'Asiento para Inodoro',
       foto: '../../assets/Fotos/Productos/Accesorios/accesorio_6.jpg',
       id_categoria: ['8'],
       id_subcategoria: '',
@@ -586,7 +586,7 @@ export class CompartidosService {
       descripcion: 'La línea de Asientos Sanitarios Pratic es fácil de instalar y con calidad. Además de ser fácil de limpiar, tiene una apertura higiénica para evitar el contacto de las manos con el inhodoro. Con la tapa envolvente, el asiento amortigua el sonido de la descarga.'
     },
     {
-      nombre: 'Kit de baño',
+      nombre: 'Kit de Baño',
       foto: '../../assets/Fotos/Productos/Accesorios/accesorio_7.jpg',
       id_categoria: ['8'],
       id_subcategoria: '',
@@ -613,7 +613,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Válvula de pozo roscable',
+      nombre: 'Válvula de Pozo Roscable',
       foto: '../../assets/Fotos/Productos/Accesorios/accesorio_8.jpg',
       id_categoria: ['5'],
       id_subcategoria: '',
@@ -640,7 +640,7 @@ export class CompartidosService {
       descripcion: ''
     }, */
     {
-      nombre: 'Válvula compact de esfera roscable',
+      nombre: 'Válvula Compact de Esfera Roscable',
       foto: '../../assets/Fotos/Productos/Riego/riego_1.jpg',
       id_categoria: ['5'],
       id_subcategoria: '',
@@ -649,7 +649,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Válvula rosca externa',
+      nombre: 'Válvula Rosca Externa',
       foto: '../../assets/Fotos/Productos/Riego/riego_2.jpg',
       id_categoria: ['5'],
       id_subcategoria: '',
@@ -676,7 +676,7 @@ export class CompartidosService {
       descripcion: '<b>DESCRIPCIÓN</b><br> Membrana asfáltica de 1,30 m2 de área, considerando sobreexposiciones y perdidas por recortes de detalle.<br><br> <b>INDICADA PARA</b><br>Alumínio: Áreas residenciales expuestas sin circulación.<br><br> <b>BENEFÍCIOS:</b><br> • Alta resistência <br> • Alta durabilidad <br> • Alta adherencia<br><br><b>RENDIMENTO APROXIMADO</b><br> * Rinde hasta 10 m2'
     },
     {
-      nombre: 'Membrana asfaltica líquida (VedalagePreto)',
+      nombre: 'Membrana Asfaltica Líquida (Vedalage Negro)',
       foto: '../../assets/Fotos/Productos/Impermeabilizantes/impermeabilizante_4.jpg',
       id_categoria: ['1'],
       id_subcategoria: '',
@@ -685,7 +685,7 @@ export class CompartidosService {
       descripcion: '<b>DESCRIPCIÓN</b><br> Vedalage® Black es una manta líquida lista para usar a base de asfalto modificado con polímeros, lista para usar. Es un agente impermeabilizante que presenta excelentes características de elasticidad, flexibilidad y adherencia.<br><br> <b>BENEFICIOS</b><br> * Listo para usar;<br> * Fácil manejo y aplicación;<br> * Alta resistencia, elasticidad y flexibilidad;<br> * A base de agua, no es agresivo con el medio ambiente y se puede aplicar en interiores;<br> * Aplicación en frío, formando una membrana continua y sin costuras;<br> * Gran resistencia y durabilidad.<br><br> <b>USO</b><br> * Cubrir losas;<br> * Áreas frías (baño, cocina, balcón, balcón y área de lavado);<br> * Muros de contención (lado de tierra);<br> * Jardineras y babero;<br> * Saunas y cámaras frigoríficas;<br> * Canalones de hormigón;<br> * Paredes y suelos.'
     },
     {
-      nombre: 'Membrana asfaltica color alumínio (Fita Autoadesiva)',
+      nombre: 'Membrana Asfaltica Color Alumínio (Viaflex Fita Autoadesiva)',
       foto: '../../assets/Fotos/Productos/Impermeabilizantes/impermeabilizante_1.png',
       id_categoria: ['1'],
       id_subcategoria: '',
@@ -694,7 +694,7 @@ export class CompartidosService {
       descripcion: '<b>DESCRIPCIÓN</b><br> Viaflex Tape es una cinta impermeable autoadhesiva compuesta por una capa de adhesivo asfáltico, cubierta con una lámina de aluminio flexible y protegida por una película plástica. Material de fácil aplicación que brinda una solución inmediata para reparaciones, fugas e infiltraciones. <br><br> <b>BENEFICIOS</b><br> Aplicación rápida y sencilla. Impermeable y resistente al agua. Buena resistencia a la luz solar. Flexible. Adhesión a la mayoría de materiales utilizados en la construcción civil, como hormigón, mortero, ladrillos, tejas, aluminio, etc. No se necesitan herramientas especiales para la aplicación. <br><br> <b>USO</b><br> Azulejos (metálicos: fibrocemento y hormigón); Tapajuntas y canaletas de metal; Protección de tubería de PVC expuesta a la intemperie; Conductos de ventilación y aire acondicionado; Ángulos, furgonetas, carrocerías de maletero; Tienda de campaña; Cierre de superposiciones en un sistema encubierto. <br><br> <b>Tamaños:</b>   10cm   15cm   20cm   30cm   45cm   94cm',
     },
     {
-      nombre: 'Membrana asfaltica color teja (Fita Autoadesiva)',
+      nombre: 'Membrana Asfaltica Color Teja (Viaflex Fita Autoadesiva)',
       foto: '../../assets/Fotos/Productos/Impermeabilizantes/impermeabilizante_2.png',
       id_categoria: ['1'],
       id_subcategoria: '',
@@ -703,7 +703,7 @@ export class CompartidosService {
       descripcion: '<b>DESCRIPCIÓN</b><br> Viaflex Tape es una cinta impermeable autoadhesiva compuesta por una capa de adhesivo asfáltico, cubierta con una lámina de aluminio flexible y protegida por una película plástica. Material de fácil aplicación que brinda una solución inmediata para reparaciones, fugas e infiltraciones. <br><br> <b>BENEFICIOS</b><br> Aplicación rápida y sencilla. Impermeable y resistente al agua. Buena resistencia a la luz solar. Flexible. Adhesión a la mayoría de materiales utilizados en la construcción civil, como hormigón, mortero, ladrillos, tejas, aluminio, etc. No se necesitan herramientas especiales para la aplicación. <br><br> <b>USO</b><br> Azulejos (metálicos: fibrocemento y hormigón); Tapajuntas y canaletas de metal; Protección de tubería de PVC expuesta a la intemperie; Conductos de ventilación y aire acondicionado; Ángulos, furgonetas, carrocerías de maletero; Tienda de campaña; Cierre de superposiciones en un sistema encubierto. <br><br> <b>Tamaños:</b>   10cm   15cm   20cm   30cm   45cm   94cm',
     },
     {
-      nombre: 'Adaptador rosca externa',
+      nombre: 'Adaptador Rosca Externa',
       foto: '../../assets/Fotos/Productos/Riego/riego_6.png',
       id_categoria: ['5'],
       id_subcategoria: '',
@@ -712,7 +712,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Adaptador rosca interna',
+      nombre: 'Adaptador Rosca Interna',
       foto: '../../assets/Fotos/Productos/Riego/riego_7.png',
       id_categoria: ['5'],
       id_subcategoria: '',
@@ -721,7 +721,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Adaptador reducción rosca externa',
+      nombre: 'Adaptador Reducción Rosca Externa',
       foto: '../../assets/Fotos/Productos/Riego/riego_8.png',
       id_categoria: ['5'],
       id_subcategoria: '',
@@ -730,7 +730,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Codo rosca interna',
+      nombre: 'Codo Rosca Interna',
       foto: '../../assets/Fotos/Productos/Riego/riego_9.png',
       id_categoria: ['5'],
       id_subcategoria: '',
@@ -739,7 +739,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Codo union doble',
+      nombre: 'Codo Union Doble',
       foto: '../../assets/Fotos/Productos/Riego/riego_10.png',
       id_categoria: ['5'],
       id_subcategoria: '',
@@ -748,7 +748,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Union en T rosca interna',
+      nombre: 'Union en T Rosca Interna',
       foto: '../../assets/Fotos/Productos/Riego/riego_11.png',
       id_categoria: ['5'],
       id_subcategoria: '',
@@ -757,7 +757,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Union en T triple',
+      nombre: 'Union en T Triple',
       foto: '../../assets/Fotos/Productos/Riego/riego_12.png',
       id_categoria: ['5'],
       id_subcategoria: '',
@@ -766,7 +766,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Union interna',
+      nombre: 'Union Interna',
       foto: '../../assets/Fotos/Productos/Riego/riego_13.png',
       id_categoria: ['5'],
       id_subcategoria: '',
@@ -775,7 +775,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Union reducción',
+      nombre: 'Union Reducción',
       foto: '../../assets/Fotos/Productos/Riego/riego_14.png',
       id_categoria: ['5'],
       id_subcategoria: '',
@@ -829,7 +829,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Ducha fria Blanca',
+      nombre: 'Ducha Fria Blanca',
       foto: '../../assets/Fotos/Productos/Accesorios/accesorio_14.jpg',
       id_categoria: ['8'],
       id_subcategoria: '',
@@ -838,7 +838,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Ducha fria Metalizada',
+      nombre: 'Ducha Fria Metalizada',
       foto: '../../assets/Fotos/Productos/Accesorios/accesorio_15.jpg',
       id_categoria: ['8'],
       id_subcategoria: '',
@@ -847,7 +847,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Sopapa para lavamanos V8 Blanca',
+      nombre: 'Sopapa para Lavamanos V8 Blanca',
       foto: '../../assets/Fotos/Productos/Accesorios/accesorio_16.png',
       id_categoria: ['8'],
       id_subcategoria: '',
@@ -856,7 +856,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Sopapa para lavamanos V8 Metalizada',
+      nombre: 'Sopapa para Lavamanos V8 Metalizada',
       foto: '../../assets/Fotos/Productos/Accesorios/accesorio_25.jpg',
       id_categoria: ['8'],
       id_subcategoria: '',
@@ -865,7 +865,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Chicotillo flexible',
+      nombre: 'Chicotillo Flexible',
       foto: '../../assets/Fotos/Productos/Accesorios/accesorio_17.png',
       id_categoria: ['8'],
       id_subcategoria: '',
@@ -910,7 +910,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Entrada de Maquina de lavar',
+      nombre: 'Entrada de Maquina de Lavar',
       foto: '../../assets/Fotos/Productos/Accesorios/accesorio_21.png',
       id_categoria: ['9'],
       id_subcategoria: '',
@@ -919,7 +919,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Salida de Maquina de lavar curvo 28mm',
+      nombre: 'Salida de Maquina de lavar Curvo 28mm',
       foto: '../../assets/Fotos/Productos/Accesorios/accesorio_22.jpg',
       id_categoria: ['9'],
       id_subcategoria: '',
@@ -928,7 +928,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Salida de Maquina de lavar recto 29mm',
+      nombre: 'Salida de Maquina de Lavar Recto 29mm',
       foto: '../../assets/Fotos/Productos/Accesorios/accesorio_23.jpg',
       id_categoria: ['9'],
       id_subcategoria: '',
@@ -937,7 +937,7 @@ export class CompartidosService {
       descripcion: ''
     },
     {
-      nombre: 'Salida de Maquina de lavar recto 22mm',
+      nombre: 'Salida de Maquina de Lavar Recto 22mm',
       foto: '../../assets/Fotos/Productos/Accesorios/accesorio_24.jpg',
       id_categoria: ['9'],
       id_subcategoria: '',
@@ -1045,7 +1045,7 @@ export class CompartidosService {
       descripcion: ''
     }, */
     {
-      nombre: 'Eco Primer',
+      nombre: 'Ecoprimer',
       foto: '../../assets/Fotos/Productos/Impermeabilizantes/impermeabilizante_5.jpg',
       id_categoria: ['1'],
       id_subcategoria: '',
@@ -1079,6 +1079,51 @@ export class CompartidosService {
       id_marca: '2',
       id : '108',
       descripcion: '<b>DESCRIPCIÓN</b><br>Revestimiento impermeabilizante flexible, bicomponente a base de resinas elastoméricas y aditivos cementicios que, en su composición, dan como resultado una membrana polimérica modificada, con cemento de excelentes características de resistencia e impermeabilidad.<br><br> <b>ESPECIFICACIONES</b><br>* Temperatura mínima/máxima. de aplicación: 10°C a 35°C<br>* Intervalo mínimo entre capas: 4 a 8 horas<br><br> <b>BENEFICIOS</b><br>* Producto de fácil aplicación, con brocha o escoba de pelo.<br>* Excelente rendimiento de flexibilidad.<br>* Aplicado sobre superficies de hormigón, mampostería y mortero.<br>* No altera la potabilidad del agua, siendo atóxico e inodoro después del curado.<br>* Resistente a altas presiones hidrostáticas positivas.<br>* Sigue los movimientos estructurales y fisuras previstos en las Normas Brasileñas.<br><br><b>USO</b><br>Depósito de agua potable apoyado o elevado de hormigón. Utilizar como sistema dual Viaplus 1000 o Viaplus Top y Viaplus 5000 estructurado con tejido de poliéster Mantex.'
+    },
+    {
+      nombre: 'Viafix',
+      foto: '../../assets/Fotos/Productos/Impermeabilizantes/viafix.webp',
+      id_categoria: ['1'],
+      id_subcategoria: '',
+      id_marca: '2',
+      id : '109',
+      descripcion: '<b>DESCRIPCIÓN</b><br>Emulsión adhesiva a base de resina especial (PVA) de alto rendimiento, compatible con cemento y cal, utilizada como promotor de adhesión para hormigón, morteros y losas, con excelentes propiedades de plasticidad.<br><br> <b>BENEFICIOS</b><br>* Proporciona una mayor adhesión a los morteros en varios sustratos, lo que permite su aplicación sobre hormigón liso <br>* Gran resistencia a la alcalinidad<br>* Permite una mejor conexión entre hormigones de diferentes edades y hormigones nuevos<br>* Proporciona morteros con gran plasticidad y resistencia mecánica al desgaste, impacto, permitiendo el acompañamiento de diferentes dilataciones de los materiales.'
+    },
+    {
+      nombre: 'Vedalage Plus',
+      foto: '../../assets/Fotos/Productos/Impermeabilizantes/vedalageplus.webp',
+      id_categoria: ['1'],
+      id_subcategoria: '',
+      id_marca: '2',
+      id : '110',
+      descripcion: '<b>DESCRIPCIÓN</b><br>Es una manta líquida de alto rendimiento lista para usar a base de resina acrílica pura, que ofrece alta elasticidad, flexibilidad y resistencia a la intemperie, además de la propiedad de reflejar la luz solar, brindando mayor confort térmico a los ambientes interiores.<br><br> <b>BENEFICIOS</b><br>* Resina acrílica pura no amarillea. <br>* Listo para usar y fácil de aplicar. <br>* Mayor rendimiento y durabilidad. <br>* Secado rápido <br>* Excelente adherencia al hormigón y mortero. <br>* Alta elasticidad y flexibilidad. <br>* Resistente a los rayos ultravioleta. <br><br> <b>USO</b><br> *Permite la colocación directa de revestimientos sin necesidad de protección mecánica. <br>* Losas de hormigón con o sin tráfico. <br>* marquesinas. <br>* Baldosas de fibrocemento. <br>* Bóvedas y cobertizos. <br>* vigas de hormigón. <br>* Canalones de hormigón o fibrocemento.'
+    },
+    {
+      nombre: 'Viapol Sella Grietas',
+      foto: '../../assets/Fotos/Productos/Impermeabilizantes/sellatrincas.webp',
+      id_categoria: ['1'],
+      id_subcategoria: '',
+      id_marca: '2',
+      id : '111',
+      descripcion: '<b>DESCRIPCIÓN</b><br>Viapol Sella Grietas es un sellador monocomponente f lexible de base acrílica, desarrollado para tratamiento de grietas y fisuras en áreas internas y externas.<br><br> <b>BENEFICIOS</b><br>* Buena estabilidad de color. <br>* Buena adherencia <br>* Buena resistencia al intemperismo. <br>* Acepta pintura. <br>* Fácil aplicación. <br>* Compatible con pinturas a base de agua. <br>* Buena resistencia a los rayos UV. <br>* Para uso interno y externo. <br>* Baja emisión de compuestos orgánicos volátiles (V.O.C); <br><br> <b>USO</b><br>* Sellado o calafateo de grietas y fisuras internas y externas. <br>* Baja retracción. <br>* No reseca y no se agrieta. <br>* Sellado de brechas en paredes de Drywall. <br>* Grietas y fisuras en morteros de fachadas. <br>* Calafateo de fisuras verticales u horizontales de baja movimiento. <br>* Sellado de brechas entre aberturas de madera o metal.'
+    },
+    {
+      nombre: 'Viaplus Reparo',
+      foto: '../../assets/Fotos/Productos/Impermeabilizantes/sellatrincas.webp',
+      id_categoria: ['1'],
+      id_subcategoria: '',
+      id_marca: '2',
+      id : '112',
+      descripcion: '<b>DESCRIPCIÓN</b><br>Impermeabilizante monocomponente blanco, a base de cementos especiales, aditivos minerales y polímeros, indicado para sellado y tratamiento de humidad en paredes internas y externas.<br><br> <b>BENEFICIOS</b><br>* Resistente a la humedad ascendente. <br>* Aplicación directa sobre revoque íntegro y bloques de hormigón y cerámica. <br>* Fácil aplicación. <br>* Puede ser usado como terminación final. <br>* Acepta pintura a base de agua. <br><br> <b>USO</b><br>Viaplus® Reparo es utilizado para impermeabilización, eliminación de la humedad en paredes internas y externas.'
+    },
+    {
+      nombre: 'ViaFoil',
+      foto: '../../assets/Fotos/Productos/Impermeabilizantes/viafoil.png',
+      id_categoria: ['1'],
+      id_subcategoria: '',
+      id_marca: '2',
+      id : '113',
+      descripcion: '<b>DESCRIPCIÓN</b><br>Revestimiento base para tejados elaborado con film de polietileno y recubierto con film reflectante aluminio que proporciona una excelente protección impermeable y aislamiento térmico a las cubiertas de edificios.<br><br> <b>BENEFICIOS</b><br>* Proporciona un mecanismo de reflexión o retención del calor, reduciendo la temperatura de la zona en verano y manteniéndola caliente en invierno.<br>* Previene problemas indeseables de goteras e infiltraciones, generalmente provocados por el desgaste natural de las baldosas, fuertes vientos o problemas de pendientes.<br>* Inhibe la proliferación de hongos, insectos y roedores.<br>* Alta durabilidad;. <br><br> <b>USO</b><br>Tejados en General.'
     },
   ];
 
@@ -1147,6 +1192,15 @@ export class CompartidosService {
       descripcion: '<b>DESCRIPCIÓN</b><br> Viaflex Tape es una cinta impermeable autoadhesiva compuesta por una capa de adhesivo asfáltico, cubierta con una lámina de aluminio flexible y protegida por una película plástica. Material de fácil aplicación que brinda una solución inmediata para reparaciones, fugas e infiltraciones. <br><br> <b>BENEFICIOS</b><br> Aplicación rápida y sencilla. Impermeable y resistente al agua. Buena resistencia a la luz solar. Flexible. Adhesión a la mayoría de materiales utilizados en la construcción civil, como hormigón, mortero, ladrillos, tejas, aluminio, etc. No se necesitan herramientas especiales para la aplicación. <br><br> <b>USO</b><br> Azulejos (metálicos: fibrocemento y hormigón); Tapajuntas y canaletas de metal; Protección de tubería de PVC expuesta a la intemperie; Conductos de ventilación y aire acondicionado; Ángulos, furgonetas, carrocerías de maletero; Tienda de campaña; Cierre de superposiciones en un sistema encubierto. <br><br> <b>Tamaños:</b>   10cm   15cm   20cm   30cm   45cm   94cm',
     },
     {
+      nombre: 'Membrana asfaltica color teja (Viaflex Fita Autoadesiva)',
+      foto: '../../assets/Fotos/Productos/Impermeabilizantes/impermeabilizante_2.png',
+      id_categoria: ['1'],
+      id_subcategoria: '',
+      id_marca: '2',
+      id : '45',
+      descripcion: '<b>DESCRIPCIÓN</b><br> Viaflex Tape es una cinta impermeable autoadhesiva compuesta por una capa de adhesivo asfáltico, cubierta con una lámina de aluminio flexible y protegida por una película plástica. Material de fácil aplicación que brinda una solución inmediata para reparaciones, fugas e infiltraciones. <br><br> <b>BENEFICIOS</b><br> Aplicación rápida y sencilla. Impermeable y resistente al agua. Buena resistencia a la luz solar. Flexible. Adhesión a la mayoría de materiales utilizados en la construcción civil, como hormigón, mortero, ladrillos, tejas, aluminio, etc. No se necesitan herramientas especiales para la aplicación. <br><br> <b>USO</b><br> Azulejos (metálicos: fibrocemento y hormigón); Tapajuntas y canaletas de metal; Protección de tubería de PVC expuesta a la intemperie; Conductos de ventilación y aire acondicionado; Ángulos, furgonetas, carrocerías de maletero; Tienda de campaña; Cierre de superposiciones en un sistema encubierto. <br><br> <b>Tamaños:</b>   10cm   15cm   20cm   30cm   45cm   94cm',
+    },
+    {
       nombre: 'Eco Primer',
       foto: '../../assets/Fotos/Productos/Impermeabilizantes/impermeabilizante_5.jpg',
       id_categoria: ['1'],
@@ -1174,14 +1228,15 @@ export class CompartidosService {
       descripcion: '<b>DESCRIPCIÓN</b><br> Mortero impermeabilizante semiflexible, bicomponente (A+B), a base de cementos especiales, aditivos minerales y polímeros con excelentes características impermeabilizantes.<br><br> <b>ESPECIFICACIONES</b><br>* Temperatura mínima/máxima. de aplicación: 10°C a 35°C<br>* Intervalo mínimo entre capas: 2 a 6 horas<br><br> <b>BENEFICIOS</b><br>* Resistente a altas presiones hidrostáticas, tanto positivas como negativas.<br>* Soporta hasta 60 metros de columna de agua (m.c.a.).<br>* Exhibe una excelente adherencia y resistencia mecánica.<br>*No altera la potabilidad del agua, siendo atóxico e inodoro.<br>* Producto de aplicación sencilla, con brocha o cepillo de cerdas.<br>* Aplicable sobre superficies de concreto, albañilería y mortero.<br>* Permite el asentamiento directo de revestimientos sin necesidad de protección mecánica en el caso de baños, cocinas y lavanderías sin cota.<br><br><b>USO</b><br>* Impermeabilización de subsuelos, cortinas, pozos de ascensores<br>* Muros de contención de concreto, cimientos, zapatas, pilares, paredes internas y externas<br>* Áreas húmedas y susceptibles de humedad en contacto con el suelo, como baños, cocinas, lavanderías, áreas de servicio y tocadores<br>* Depósito de agua potable enterrado<br>* Sauna húmeda<br>* Estructuras sujetas a infiltración del nivel freático<br>* Sistema dual Viaplus 1000 y Viaplus 7000 o Viaplus 5000 estructurado con tela de poliéster Mantex para depósito de agua potable apoyado y elevado<br>* Sistema dual Viaplus 1000 y Viaplus 7000 para piscinas de concreto enterradas/espejos de agua enterrados'
     },
     {
-      nombre: 'Membrana asfaltica líquida (VedalagePreto)',
+      nombre: 'Membrana Asfaltica Líquida (Vedalage Negro)',
       foto: '../../assets/Fotos/Productos/Impermeabilizantes/impermeabilizante_4.jpg',
       id_categoria: ['1'],
       id_subcategoria: '',
       id_marca: '2',
       id : '43',
       descripcion: '<b>DESCRIPCIÓN</b><br> Vedalage® Black es una manta líquida lista para usar a base de asfalto modificado con polímeros, lista para usar. Es un agente impermeabilizante que presenta excelentes características de elasticidad, flexibilidad y adherencia.<br><br> <b>BENEFICIOS</b><br> * Listo para usar;<br> * Fácil manejo y aplicación;<br> * Alta resistencia, elasticidad y flexibilidad;<br> * A base de agua, no es agresivo con el medio ambiente y se puede aplicar en interiores;<br> * Aplicación en frío, formando una membrana continua y sin costuras;<br> * Gran resistencia y durabilidad.<br><br> <b>USO</b><br> * Cubrir losas;<br> * Áreas frías (baño, cocina, balcón, balcón y área de lavado);<br> * Muros de contención (lado de tierra);<br> * Jardineras y babero;<br> * Saunas y cámaras frigoríficas;<br> * Canalones de hormigón;<br> * Paredes y suelos.'
-    }
+    },
+    
   ];
 
   private IdCategoria;
@@ -1307,19 +1362,21 @@ export class CompartidosService {
 
   public filtrarByNombre(name): void {
     name = name+'';
-    let filtradoz: Producto[];
-    let filtra2: Producto[];
+    let filtradosProd: Producto[];
+    let filtradosProdCat: Producto[];
 
-
-    filtradoz = this.PRODUCTOS.filter(x => (x.nombre.toUpperCase().includes(name.toUpperCase()) === true));//filter by product name
+    debugger;
+    filtradosProd = this.PRODUCTOS.filter(x => (x.nombre.toUpperCase().includes(name.toUpperCase()) === true));//filter by product name
     let categoriasFiltradas = this.CATEGORIAS.filter(x => (x.nombre.toUpperCase().includes(name.toUpperCase()) === true));//filter categories by name
     for(let i = 0; i < categoriasFiltradas.length; i++){
-      filtra2 = this.getProductosByIdCategoria(categoriasFiltradas[i].id);//filter productos by category name
+      filtradosProdCat = this.getProductosByIdCategoria(categoriasFiltradas[i].id);//filter productos by category name
     }
-    filtra2 = filtra2.filter(prod => (filtradoz.find(filt => prod.id === filt.id) == undefined)) //don't add same products
+    if(filtradosProdCat !== undefined){
+      filtradosProdCat = filtradosProdCat.filter(prod => (filtradosProd.find(filt => prod.id === filt.id) == undefined)) //don't add same products
+      filtradosProd = this.concatObjectArray(filtradosProd, filtradosProdCat);
+    }
 
-    filtradoz = this.concatObjectArray(filtradoz, filtra2);
-    this.changeFiltrados.next(filtradoz);
+    this.changeFiltrados.next(filtradosProd);
   }
 
   /* changeFiltradosDo(id) {
