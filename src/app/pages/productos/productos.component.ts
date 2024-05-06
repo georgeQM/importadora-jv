@@ -3,6 +3,7 @@ import { MatDialog, MAT_DIALOG_DATA } from '@angular/material/dialog';
 import { CompartidosService, Producto } from '../../services/compartidos.service';
 import { DetalleComponent } from '../../components/detalle/detalle.component';
 import { Observable } from 'rxjs';
+import { Router, RouterModule } from '@angular/router';
 
 export interface DialogData {
   animal: 'panda' | 'unicorn' | 'lion';
@@ -20,22 +21,27 @@ export class ProductosComponent implements OnInit {
 
   constructor(
     private compartidos_service: CompartidosService,
-    public dialog: MatDialog
+    public dialog: MatDialog,
+    public router: Router
   ) {
 
   }
 
   ngOnInit(): void {
     this.idCategoria = this.compartidos_service.getIdCategoria();
-    this.compartidos_service.filtrarByIdCategoria(this.idCategoria);
-    /* this.compartidos_service.changeFiltrados.subscribe(value => {
-      this.productos = value;
-      console.log(this.productos); 
-    }); */
-    //works only from home
-    this.compartidos_service.changeFiltrados.subscribe(value => {
-      this.productos = value;
-    });
+    if(this.idCategoria === undefined){
+      this.productos = this.compartidos_service.getProductos();
+    } else {
+      this.compartidos_service.filtrarByIdCategoria(this.idCategoria);
+    }
+      /* this.compartidos_service.changeFiltrados.subscribe(value => {
+        this.productos = value;
+        console.log(this.productos); 
+      }); */
+      //works only from home
+      this.compartidos_service.changeFiltrados.subscribe(value => {
+        this.productos = value;
+      });
   }
 
   public openDialog(producto) {
@@ -47,6 +53,21 @@ export class ProductosComponent implements OnInit {
       closeOnNavigation: true
       // backdropClass: 'bdrop'
     });
+  }
+
+  
+
+  public openPage(producto) {
+    this.compartidos_service.setProducto(producto);
+    let nombreRuta = this.compartidos_service.createRouteFromName(producto.nombre);
+    this.router.navigate(["producto", nombreRuta]);
+    /* this.dialog.open(DetalleComponent, {
+      width: '900px',
+      panelClass:'custom-dialog',
+      hasBackdrop: true,
+      closeOnNavigation: true
+      // backdropClass: 'bdrop'
+    }); */
   }
 
 }

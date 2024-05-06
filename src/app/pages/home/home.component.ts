@@ -52,13 +52,16 @@ export class HomeComponent implements OnInit {
 
   public openDialog(producto) {
     this.compartidos_service.setProducto(producto);
-    this.dialog.open(DetalleComponent, {
+    let nombreRuta = this.compartidos_service.createRouteFromName(producto.nombre);
+    this.router.navigate(["producto", nombreRuta]);
+
+    /* this.dialog.open(DetalleComponent, {
       width: '900px',
       panelClass:'custom-dialog',
       hasBackdrop: true,
       closeOnNavigation: true
       // backdropClass: 'bdrop'
-    });
+    }); */
   }
 
 }

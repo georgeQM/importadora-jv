@@ -10,7 +10,7 @@ const routes: Routes = [
     { path: 'home', component: HomeComponent },
     { path: 'productos', component: ProductosComponent },
     { path: 'about', component: AboutComponent },
-    { path: 'producto', component: AboutComponent },
+    { path: 'producto/:producto', component: DetalleProductoComponent },
     { path: '',   redirectTo: '/home', pathMatch: 'full' },
     { path: '**', component: HomeComponent }
 ];

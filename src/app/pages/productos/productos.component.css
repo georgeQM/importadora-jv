@@ -5,6 +5,7 @@
 
 .card {
     z-index: 1;
+    border: none;
 }
 
 .container-prods {
