@@ -3,7 +3,9 @@
 }
 
 .fixed_header {
-    position: relative;
+    position: sticky;
+    top: 0px;
+    z-index: 1000000;
 }
 
 

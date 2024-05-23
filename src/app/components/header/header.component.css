@@ -1,8 +1,8 @@
-.header {
+.headerCustom {
     position: fixed;
     top: 0px;
-    width: inherit;
-    z-index: 3;
+    width: 100%;
+    z-index: 1000;
 }
 
 .bordeIcon:hover {

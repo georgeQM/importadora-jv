@@ -3,11 +3,6 @@
     overflow-y: auto !important;
 }
 
-.card {
-    z-index: 1;
-    border: none;
-}
-
 .container-prods {
     z-index: 1;
     overflow: auto;

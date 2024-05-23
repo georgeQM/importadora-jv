@@ -73,6 +73,17 @@
     vertical-align: middle;
 }
 
+.centrarItems {
+    text-align: center !important;
+    justify-content: center !important;
+    align-items: center !important;
+    vertical-align: middle;
+}
+
+.centrarLetras {
+    text-align: center !important;
+}
+
 html,
 body {
     height: 100%;
@@ -81,8 +92,8 @@ body {
 body {
     margin: 0;
     font-family: 'Mulish-font';
-    font-weight: 300;
-    font-size: 1rem;
+    font-weight: 450;
+    font-size: 105%;
     font-style: normal;
 }
 
@@ -95,4 +106,9 @@ footer {
     position: static;
     bottom: 0px;
     width: 100%;
+}
+
+.card {
+    z-index: 1;
+    border: none;
 }
