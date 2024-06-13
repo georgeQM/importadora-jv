@@ -4,6 +4,7 @@ import { HomeComponent } from './pages/home/home.component';
 import { ProductosComponent } from './pages/productos/productos.component';
 import { AboutComponent } from './pages/about/about.component';
 import { DetalleProductoComponent } from './pages/detalle-producto/detalle-producto.component';
+import { LocationsComponent } from './pages/locations/locations.component';
 
 
 const routes: Routes = [
@@ -11,6 +12,7 @@ const routes: Routes = [
     { path: 'productos', component: ProductosComponent },
     { path: 'about', component: AboutComponent },
     { path: 'producto/:producto', component: DetalleProductoComponent },
+    { path: 'locaciones', component: LocationsComponent },
     { path: '',   redirectTo: '/home', pathMatch: 'full' },
     { path: '**', component: HomeComponent }
 ];

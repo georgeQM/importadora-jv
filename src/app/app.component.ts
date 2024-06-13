@@ -1,4 +1,5 @@
 import { Component, Input } from '@angular/core';
+import {MatButtonModule} from '@angular/material/button';
 
 @Component({
   selector: 'app-root',
@@ -39,4 +40,10 @@ export class AppComponent {
       title: ''
     }
   ];
+  public openMenu: boolean = false;
+  isOver = false;
+
+  clickMenu(){
+    this.openMenu = !this.openMenu;
+  }
 }
