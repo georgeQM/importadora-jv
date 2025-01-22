@@ -12,6 +12,7 @@ export class HeaderComponent implements OnInit {
 
     public searchText = '';
     public categorias;
+    public catalogos;
 
     constructor(
         private compartidos_service: CompartidosService,
@@ -23,6 +24,7 @@ export class HeaderComponent implements OnInit {
 
     ngOnInit(): void {
         this.categorias = this.compartidos_service.getCategorias();
+        this.catalogos = this.compartidos_service.getCatalogues();
     }
 
     setCategoria(id){
@@ -35,6 +37,10 @@ export class HeaderComponent implements OnInit {
         this.router.navigate(['/productos']);
         //}
         //console.log('wtfs');
+    }
+    downloadCatalogue(url){
+        console.log(url);
+        window.open(url, '_blank');
     }
 
     onSearchInput(text) {

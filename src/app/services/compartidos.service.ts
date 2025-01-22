@@ -1239,6 +1239,30 @@ export class CompartidosService {
     
   ];
 
+  private CATALOGOS = [
+    {
+      nombre: 'Viapol',
+      foto: '../../assets/Fotos/Marcas/viapol-logo.png',
+      url: 'https://drive.google.com/file/d/13zUxLOWV0adFizthyMS-aq90nDFzk_Yj/view?usp=drive_link',
+      id_marca: '2',
+      id : '1',
+    },
+    {
+      nombre: 'Viqua',
+      foto: '../../assets/Fotos/Marcas/viqua-logo.png',
+      url: 'https://drive.google.com/file/d/1fgSZNubdknrGtqautJtWqP2oGQNFF5_9/view?usp=drive_link',
+      id_marca: '1',
+      id : '2',
+    },
+    {
+      nombre: 'Plasbohn',
+      foto: '../../assets/Fotos/Marcas/plasbohn-logojpg.jpg',
+      url: 'https://drive.google.com/file/d/1HwkkoWUirL4qOM2mg00lbW0uiL9DLoD2/view?usp=sharing',
+      id_marca: '3',
+      id : '3',
+    }
+  ];
+
   private IdCategoria;
 
   private IdProducto;
@@ -1305,6 +1329,14 @@ export class CompartidosService {
 
   setCategorias(id): void {
     this.CATEGORIAS = id;
+  }
+
+  getCatalogues(): any {
+    return this.CATALOGOS;
+  }
+
+  setCatalogues(): any {
+    return this.CATALOGOS;
   }
 
   getDestacados(): any {

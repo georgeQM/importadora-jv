@@ -15,22 +15,54 @@ import { FormsModule } from '@angular/forms';
 export class LocationsComponent implements OnInit {
   public ciudades = [
     { 
-      nombre: 'Santa Cruz', 
+      nombre: 'Santa Cruz',
+      bandera: '../../../assets/Fotos/Ciudades/SantaCruz.png',
       locaciones: [
         {
-          nombre: 'Alto San Pedro',
+          nombre: 'Mercado Alto San Pedro',
           ubicacion: 'https://maps.app.goo.gl/DAad1JfRahgvbTiH7'
+        },
+        {
+          nombre: 'Mercado Ferreteros Brasil',
+          ubicacion: 'https://maps.app.goo.gl/VFS4J5rz2Q8ozTrQ7'
         }
       ] 
     },
     { 
       nombre: 'La Paz', 
+      bandera: '../../../assets/Fotos/Ciudades/LaPaz.png',
       locaciones: [] 
     },
     { 
       nombre: 'Cochabamba', 
+      bandera: '../../../assets/Fotos/Ciudades/Cochabamba.jpg',
+      locaciones: [
+        {
+          nombre: 'Mercado La Pampa',
+          ubicacion: 'https://maps.app.goo.gl/pqPs8GyciT17ujHc7'
+        },
+        {
+          nombre: 'Mercado Quillacollo',
+          ubicacion: 'https://maps.app.goo.gl/6HwKPKwdBAdtXJQy7'
+        },
+        
+      ] 
+    },
+    { 
+      nombre: 'Trinidad', 
+      bandera: '../../../assets/Fotos/Ciudades/beni.jpg',
       locaciones: [] 
-    }
+    },
+    { 
+      nombre: 'Tarija', 
+      bandera: '',
+      locaciones: [] 
+    },
+    { 
+      nombre: 'Oruro', 
+      bandera: '',
+      locaciones: [] 
+    },
   ];
   constructor(){
     /* this.ciudades = [

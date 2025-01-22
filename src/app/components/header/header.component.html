@@ -40,6 +40,24 @@
                         </li>
                     </ul>
                 </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle letrablanca" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Catálogos
+                    </a>
+                    <ul class="dropdown-menu mx-auto m-1" aria-labelledby="navbarDropdown" style="position: absolute;">
+                        <li *ngFor="let catalogo of catalogos" class="dropdown-item">
+                            <div class="row pointer" style="margin-right: 25px" (click)="downloadCatalogue(catalogo.url)">
+                                <div class="col-4">
+                                    <img src="{{ catalogo.foto }}" class="rounded-circle" style="width: 20px; height: 20px;" alt="">
+                                </div>
+                               
+                                <div class="col-8" style="text-align: left; padding-left: 0; margin-left: 1">
+                                    <a class="">{{ catalogo.nombre }}</a>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </li>
                 <li class="nav-item" routerLinkActive="active">
                     <a class="nav-link letrablanca" aria-current="page" routerLinkActive="active" routerLink="/locaciones">¿Dónde comprar?</a>
                 </li>
