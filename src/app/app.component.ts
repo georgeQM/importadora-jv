@@ -1,5 +1,6 @@
 import { Component, HostListener, Input } from '@angular/core';
 import {MatButtonModule} from '@angular/material/button';
+import { Title, Meta } from '@angular/platform-browser';
 
 @Component({
   selector: 'app-root',
@@ -7,7 +8,7 @@ import {MatButtonModule} from '@angular/material/button';
   styleUrls: ['./app.component.css']
 })
 export class AppComponent {
-  title = 'Bienvenido a la pagina oficial de';
+  //title = 'Bienvenido a la pagina oficial de';
   public imagenes = [
     {
       image: '/assets/Fotos/Banners-menu/banner_1.png',
@@ -42,6 +43,18 @@ export class AppComponent {
   ];
   public openMenu: boolean = false;
   isOver = false;
+
+  constructor(private title: Title, private meta: Meta) {
+  this.title.setTitle('impermeabilizantes y grifos | Importadora JV');
+  this.meta.updateTag({
+    name: 'description',
+    content: 'Somos una empresa boliviana con sede en Santa Cruz de la Sierra, fundada en el año 2008. Nos especializamos en la importación y distribución de productos principalmente brasileños de la más alta calidad'
+  });
+  this.meta.updateTag({
+    name: 'keywords',
+    content: 'impermeabilizante viapol viqua plasbohn membranas goteras grifos Bolivia Santa Cruz'
+  });
+}
 
   // Cuando el menú cambie (por ejemplo, al hacer clic en el botón)
   toggleMenu(isOpen: boolean): void {
