@@ -1,4 +1,4 @@
-import { Component, Input } from '@angular/core';
+import { Component, HostListener, Input } from '@angular/core';
 import {MatButtonModule} from '@angular/material/button';
 
 @Component({
@@ -43,7 +43,34 @@ export class AppComponent {
   public openMenu: boolean = false;
   isOver = false;
 
-  clickMenu(){
+  // Cuando el menú cambie (por ejemplo, al hacer clic en el botón)
+  toggleMenu(isOpen: boolean): void {
+    this.openMenu = isOpen;
+  }
+
+  // Listener para el evento scroll
+  @HostListener('window:scroll', ['$event'])
+  onScroll(event: Event): void {
+    if (this.openMenu) {
+      this.closeMenu();
+    }
+  }
+
+  // Listener para el evento touchstart
+  @HostListener('document:touchstart', ['$event'])
+  onTouch(event: Event): void {
+    if (this.openMenu) {
+      this.closeMenu();
+    }
+  }
+
+  // Función que cierra el menú
+  closeMenu(): void {
+    this.openMenu = false;
+  }
+
+  openCloseMenu(){
     this.openMenu = !this.openMenu;
   }
 }
+
