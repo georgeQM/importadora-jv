@@ -48,7 +48,7 @@ export class AppComponent {
   this.title.setTitle('impermeabilizantes y grifos | Importadora JV');
   this.meta.updateTag({
     name: 'description',
-    content: 'Somos una empresa boliviana con sede en Santa Cruz de la Sierra, fundada en el año 2008. Nos especializamos en la importación y distribución de productos principalmente brasileños de la más alta calidad'
+    content: 'Importadora JV es una empresa boliviana con sede en Santa Cruz de la Sierra especializada en impermeabilizantes, grifos y conexiones'
   });
   this.meta.updateTag({
     name: 'keywords',

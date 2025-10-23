@@ -13,6 +13,7 @@ const routes: Routes = [
     { path: 'about', component: AboutComponent },
     { path: 'producto/:producto', component: DetalleProductoComponent },
     { path: 'locaciones', component: LocationsComponent },
+    { path: 'descargar-fichas-tecnicas', redirectTo: '/assets/Pdfs/fichas-tecnicas-2024.pdf', pathMatch: 'full' },
     { path: '',   redirectTo: '/home', pathMatch: 'full' },
     { path: '**', component: HomeComponent }
 ];
