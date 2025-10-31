@@ -682,6 +682,7 @@ export class CompartidosService {
       id_subcategoria: '',
       id_marca: '2',
       id : '43',
+      fichaTecnica: '../../assets/Pdfs/25-10-Viapol-ficha-tecnica-vedalage-preto.pdf',
       descripcion: '<b>DESCRIPCIÓN</b><br> Vedalage® Black es una manta líquida lista para usar a base de asfalto modificado con polímeros, lista para usar. Es un agente impermeabilizante que presenta excelentes características de elasticidad, flexibilidad y adherencia.<br><br> <b>BENEFICIOS</b><br> • Listo para usar;<br> • Fácil manejo y aplicación;<br> • Alta resistencia, elasticidad y flexibilidad;<br> • A base de agua, no es agresivo con el medio ambiente y se puede aplicar en interiores;<br> • Aplicación en frío, formando una membrana continua y sin costuras;<br> • Gran resistencia y durabilidad.<br><br> <b>USO</b><br> • Cubrir losas;<br> • Áreas frías (baño, cocina, balcón, balcón y área de lavado);<br> • Muros de contención (lado de tierra);<br> • Jardineras y babero;<br> • Saunas y cámaras frigoríficas;<br> • Canalones de hormigón;<br> • Paredes y suelos.'
     },
     {
@@ -1051,6 +1052,7 @@ export class CompartidosService {
       id_subcategoria: '',
       id_marca: '2',
       id : '105',
+      fichaTecnica: '../../assets/Pdfs/25-10-Viapol-ficha-tecnica-ecoprimer.pdf',
       descripcion: '<b>DESCRIPCIÓN:</b><br>Ecoprimer es una imprimación para la unión de tapetes y cintas asfálticas al agua compuestas por asfaltos modificados y aditivos sin disolventes, con bajo contenido en compuestos orgánicos volátiles (COV), para aplicación en frío sobre hormigón, mortero, mampostería y superficies de fibra de vidrio. <br><br> <b>BENEFICIOS</b> <br> • Listo para usar;<br> • Fácil manejo y aplicación;<br> • Buena adherencia y alta resistencia.;<br> • No agresivo con el medio ambiente, se puede aplicar en interiores..<br><br> <b>USO</b><br> Ecoprimer se puede aplicar sobre concreto, mortero, mampostería, superficies de fibra de vidrio, como imprimación para:<br> • Pegado de mantas asfalticas y cintas autoadhesivas;<br> • Soluciones de asfalto moldeadas en el lugar.'
     },
     {
@@ -1069,6 +1071,7 @@ export class CompartidosService {
       id_subcategoria: '',
       id_marca: '2',
       id : '107',
+      fichaTecnica: '../../assets/Pdfs/25-10-Viapol-ficha-tecnica-viaplus-1000.pdf',
       descripcion: '<b>DESCRIPCIÓN</b><br> Mortero impermeabilizante semiflexible, bicomponente (A+B), a base de cementos especiales, aditivos minerales y polímeros con excelentes características impermeabilizantes.<br><br> <b>ESPECIFICACIONES</b><br>• Temperatura mínima/máxima. de aplicación: 10°C a 35°C<br>• Intervalo mínimo entre capas: 2 a 6 horas<br><br> <b>BENEFICIOS</b><br>• Resistente a altas presiones hidrostáticas, tanto positivas como negativas.<br>• Soporta hasta 60 metros de columna de agua (m.c.a.).<br>• Exhibe una excelente adherencia y resistencia mecánica.<br>•No altera la potabilidad del agua, siendo atóxico e inodoro.<br>• Producto de aplicación sencilla, con brocha o cepillo de cerdas.<br>• Aplicable sobre superficies de concreto, albañilería y mortero.<br>• Permite el asentamiento directo de revestimientos sin necesidad de protección mecánica en el caso de baños, cocinas y lavanderías sin cota.<br><br><b>USO</b><br>• Impermeabilización de subsuelos, cortinas, pozos de ascensores<br>• Muros de contención de concreto, cimientos, zapatas, pilares, paredes internas y externas<br>• Áreas húmedas y susceptibles de humedad en contacto con el suelo, como baños, cocinas, lavanderías, áreas de servicio y tocadores<br>• Depósito de agua potable enterrado<br>• Sauna húmeda<br>• Estructuras sujetas a infiltración del nivel freático<br>• Sistema dual Viaplus 1000 y Viaplus 7000 o Viaplus 5000 estructurado con tela de poliéster Mantex para depósito de agua potable apoyado y elevado<br>• Sistema dual Viaplus 1000 y Viaplus 7000 para piscinas de concreto enterradas/espejos de agua enterrados'
     },
     {
@@ -1078,6 +1081,7 @@ export class CompartidosService {
       id_subcategoria: '',
       id_marca: '2',
       id : '108',
+      fichaTecnica: '../../assets/Pdfs/25-10-Viapol-ficha-tecnica-viaplus-5000.pdf',
       descripcion: '<b>DESCRIPCIÓN</b><br>Revestimiento impermeabilizante flexible, bicomponente a base de resinas elastoméricas y aditivos cementicios que, en su composición, dan como resultado una membrana polimérica modificada, con cemento de excelentes características de resistencia e impermeabilidad.<br><br> <b>ESPECIFICACIONES</b><br>• Temperatura mínima/máxima. de aplicación: 10°C a 35°C<br>• Intervalo mínimo entre capas: 4 a 8 horas<br><br> <b>BENEFICIOS</b><br>• Producto de fácil aplicación, con brocha o escoba de pelo.<br>• Excelente rendimiento de flexibilidad.<br>• Aplicado sobre superficies de hormigón, mampostería y mortero.<br>• No altera la potabilidad del agua, siendo atóxico e inodoro después del curado.<br>• Resistente a altas presiones hidrostáticas positivas.<br>• Sigue los movimientos estructurales y fisuras previstos en las Normas Brasileñas.<br><br><b>USO</b><br>Depósito de agua potable apoyado o elevado de hormigón. Utilizar como sistema dual Viaplus 1000 o Viaplus Top y Viaplus 5000 estructurado con tejido de poliéster Mantex.'
     },
     {
@@ -1096,6 +1100,7 @@ export class CompartidosService {
       id_subcategoria: '',
       id_marca: '2',
       id : '110',
+      fichaTecnica: '../../assets/Pdfs/25-10-Viapol-ficha-tecnica-vedalage-plus.pdf',
       descripcion: '<b>DESCRIPCIÓN</b><br>Es una manta líquida de alto rendimiento lista para usar a base de resina acrílica pura, que ofrece alta elasticidad, flexibilidad y resistencia a la intemperie, además de la propiedad de reflejar la luz solar, brindando mayor confort térmico a los ambientes interiores.<br><br> <b>BENEFICIOS</b><br>• Resina acrílica pura no amarillea. <br>• Listo para usar y fácil de aplicar. <br>• Mayor rendimiento y durabilidad. <br>• Secado rápido <br>• Excelente adherencia al hormigón y mortero. <br>• Alta elasticidad y flexibilidad. <br>• Resistente a los rayos ultravioleta. <br><br> <b>USO</b><br> •Permite la colocación directa de revestimientos sin necesidad de protección mecánica. <br>• Losas de hormigón con o sin tráfico. <br>• marquesinas. <br>• Baldosas de fibrocemento. <br>• Bóvedas y cobertizos. <br>• vigas de hormigón. <br>• Canalones de hormigón o fibrocemento.'
     },
     {
@@ -1105,6 +1110,7 @@ export class CompartidosService {
       id_subcategoria: '',
       id_marca: '2',
       id : '111',
+      fichaTecnica: '../../assets/Pdfs/25-10-Viapol-ficha-tecnica-sella-grietas.pdf',
       descripcion: '<b>DESCRIPCIÓN</b><br>Viapol Sella Grietas es un sellador monocomponente flexible de base acrílica, desarrollado para tratamiento de grietas y fisuras en áreas internas y externas.<br><br> <b>BENEFICIOS</b><br>• Buena estabilidad de color. <br>• Buena adherencia <br>• Buena resistencia al intemperismo. <br>• Acepta pintura. <br>• Fácil aplicación. <br>• Compatible con pinturas a base de agua. <br>• Buena resistencia a los rayos UV. <br>• Para uso interno y externo. <br>• Baja emisión de compuestos orgánicos volátiles (V.O.C); <br><br> <b>USO</b><br>• Sellado o calafateo de grietas y fisuras internas y externas. <br>• Baja retracción. <br>• No reseca y no se agrieta. <br>• Sellado de brechas en paredes de Drywall. <br>• Grietas y fisuras en morteros de fachadas. <br>• Calafateo de fisuras verticales u horizontales de baja movimiento. <br>• Sellado de brechas entre aberturas de madera o metal.'
     },
     {
@@ -1114,6 +1120,7 @@ export class CompartidosService {
       id_subcategoria: '',
       id_marca: '2',
       id : '112',
+      fichaTecnica: '../../assets/Pdfs/25-10-Viapol-ficha-tecnica-viaplus-reparo.pdf',
       descripcion: '<b>DESCRIPCIÓN</b><br>Impermeabilizante monocomponente blanco, a base de cementos especiales, aditivos minerales y polímeros, indicado para sellado y tratamiento de humidad en paredes internas y externas.<br><br> <b>BENEFICIOS</b><br>• Resistente a la humedad ascendente. <br>• Aplicación directa sobre revoque íntegro y bloques de hormigón y cerámica. <br>• Fácil aplicación. <br>• Puede ser usado como terminación final. <br>• Acepta pintura a base de agua. <br><br> <b>USO</b><br>Viaplus® Reparo es utilizado para impermeabilización, eliminación de la humedad en paredes internas y externas.'
     },
     {
@@ -1505,5 +1512,6 @@ export interface Producto {
   id_subcategoria: string,
   id_marca: string, 
   id: string,
+  fichaTecnica?: string,
   descripcion: string
 };

@@ -13,7 +13,14 @@
             </div>
             <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 vertical-center">
                 <div class="">
-                <h1 class="letraviqua mb-5">{{product.nombre | slice:0:100}}</h1>
+                <h1 class="letraviqua mb-5">
+                    {{product.nombre | slice:0:100}}
+                    <img *ngIf="product.fichaTecnica != undefined" src="../../../assets/icons/pdf-icon.png"
+                    alt="icon"
+                    class="pointer"
+                    style="width:40px; height:40px; margin-left:10px; vertical-align:middle;"
+                    (click)="downloadFichaTecnica(product.fichaTecnica)">
+                </h1>
                 <span class="letranegra" [innerHTML]="product.descripcion">
                 </span>
                 </div>

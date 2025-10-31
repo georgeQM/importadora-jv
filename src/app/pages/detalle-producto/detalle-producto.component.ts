@@ -52,4 +52,11 @@ export class DetalleProductoComponent implements OnInit {
     this.relacionados = this.compartidos_service.getProductosRelacionadosByProducto(this.product);
     window.scrollTo(0, 0);
   }
+
+  downloadFichaTecnica(fichaTecnica: string){
+    let newRelativeUrl = this.router.createUrlTree([fichaTecnica]);
+    let baseUrl = window.location.href.replace(this.router.url, '');
+
+    window.open(baseUrl + newRelativeUrl, '_blank');
+  }
 }
