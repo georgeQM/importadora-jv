@@ -1066,7 +1066,7 @@ export class CompartidosService {
     },
     {
       nombre: 'Viaplus 1000',
-      foto: '../../assets/Fotos/Productos/Impermeabilizantes/viaplusMil.webp',
+      foto: '../../assets/Fotos/Productos/Impermeabilizantes/viaplusMil.jpg',
       id_categoria: ['1'],
       id_subcategoria: '',
       id_marca: '2',
@@ -1227,7 +1227,7 @@ export class CompartidosService {
     },
     {
       nombre: 'Viaplus 1000',
-      foto: '../../assets/Fotos/Productos/Impermeabilizantes/viaplusMil.webp',
+      foto: '../../assets/Fotos/Productos/Impermeabilizantes/viaplusMil.jpg',
       id_categoria: ['1'],
       id_subcategoria: '',
       id_marca: '2',
