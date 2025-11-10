@@ -41,7 +41,7 @@ export class DetalleProductoComponent implements OnInit {
   }
 
   buyThis(){
-    window.open('https://wa.me/59171635250?text=Hola,+estoy+interesado+en+el+producto+'+this.product.nombre+'+me+proporciona+mas+información+por+favor','_blank');
+    window.open('https://wa.me/59167978690?text=Hola,+estoy+interesado+en+el+producto+'+this.product.nombre+'+me+proporciona+mas+información+por+favor','_blank');
   }
 
   openDialog(producto){
