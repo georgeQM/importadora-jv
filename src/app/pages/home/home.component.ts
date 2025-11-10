@@ -5,7 +5,7 @@ import { Observable } from 'rxjs';
 import { promise } from 'protractor';
 import { MatDialog } from '@angular/material/dialog';
 import { DetalleComponent } from '../../components/detalle/detalle.component';
-import { Meta } from '@angular/platform-browser';
+import { Meta, Title } from '@angular/platform-browser';
 
 
 
@@ -25,24 +25,31 @@ export class HomeComponent implements OnInit {
     private route: ActivatedRoute,
     private router: Router,
     public dialog: MatDialog,
-    private meta: Meta
+    private meta: Meta,
+    private title: Title, 
     ) { 
       this.meta.updateTag({ name: 'Title', content: 'Importadora JV ImportadoraJV' });
       this.meta.updateTag({ name: 'description', content: 'Somos una empresa boliviana con sede en Santa Cruz de la Sierra, fundada en el año 2008. Nos especializamos en la importación y distribución de productos principalmente brasileños de la más alta calidad' });
       this.meta.updateTag({ name: 'keywords', content: 'impermeabilizante viapol viqua plasbohn membranas goteras grifos Bolivia Santa Cruz' });
       this.meta.updateTag({ name: 'lang', content: 'es' });
-
+      this.title.setTitle('impermeabilizantes y grifos | Importadora JV');
+      this.meta.updateTag({
+        name: 'description',
+        content: 'Importadora JV es una empresa boliviana con sede en Santa Cruz de la Sierra especializada en impermeabilizantes, grifos y conexiones'
+      });
+      this.meta.updateTag({
+        name: 'keywords',
+        content: 'impermeabilizante viapol viqua plasbohn membranas goteras grifos Bolivia Santa Cruz'
+      });
     }
 
   ngOnInit(): void {
     this.categorias = this.compartidos_service.getCategorias();
     this.destacados = this.compartidos_service.getDestacados();
     this.marcas = this.compartidos_service.getMarcas();
-    console.log(this.categorias);
   }
 
   setCategoria(id){
-    console.log(id);
     this.compartidos_service.setIdCategoria(id);
     this.compartidos_service.filtrarByIdCategoria(id);
     //this.compartidos_service.getProductosByIdCategoria(id);

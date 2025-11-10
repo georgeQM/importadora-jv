@@ -3,6 +3,7 @@ import { CommonModule } from '@angular/common';
 import { BrowserModule } from '@angular/platform-browser';
 import { CompartidosService, Producto } from 'src/app/services/compartidos.service';
 import { ActivatedRoute, Router } from '@angular/router';
+import { Title, Meta } from '@angular/platform-browser';
 
 @Component({
   selector: 'app-detalle-producto',
@@ -20,7 +21,9 @@ export class DetalleProductoComponent implements OnInit {
   constructor(
     private compartidos_service: CompartidosService,
     private route: ActivatedRoute,
-    public router: Router
+    public router: Router,
+    private title: Title, 
+    private meta: Meta
   ){
     /* debugger;
     this.product = this.compartidos_service.getProducto();
@@ -29,6 +32,7 @@ export class DetalleProductoComponent implements OnInit {
       this.product = this.compartidos_service.getProductoByUrlName(paramProductName);
     }
     this.relacionados = this.compartidos_service.getProductosRelacionadosByProducto(this.product); */
+   
   }
   ngOnInit(): void {
     debugger;
@@ -38,6 +42,11 @@ export class DetalleProductoComponent implements OnInit {
       this.product = this.compartidos_service.getProductoByUrlName(paramProductName);
     }
     this.relacionados = this.compartidos_service.getProductosRelacionadosByProducto(this.product);
+    this.title.setTitle(this.product.nombre);
+    this.meta.updateTag({
+      name: 'description',
+      content: this.product.descripcion.substring(0, 300)
+    });
   }
 
   buyThis(){

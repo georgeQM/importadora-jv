@@ -2,6 +2,7 @@ import { Component, OnInit, Input, NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';  
 import { BrowserModule } from '@angular/platform-browser';
 import { FormsModule } from '@angular/forms';
+import { Meta, Title } from '@angular/platform-browser';
 
 
 
@@ -64,13 +65,24 @@ export class LocationsComponent implements OnInit {
       locaciones: [] 
     },
   ];
-  constructor(){
+  constructor(
+    private meta: Meta,
+    private title: Title,
+  ){
     /* this.ciudades = [
       { nombre: 'Ciudad 1', locaciones: ['Locación 1', 'Locación 2', 'Locación 3'] },
       { nombre: 'Ciudad 2', locaciones: ['Locación A', 'Locación B', 'Locación C'] },
       { nombre: 'Ciudad 3', locaciones: ['Locación X', 'Locación Y', 'Locación Z'] },
     ]; */
-    console.log(this.ciudades);
+    this.title.setTitle('impermeabilizantes y grifos | Importadora JV');
+    this.meta.updateTag({
+      name: 'description',
+      content: 'Importadora JV es una empresa boliviana con sede en Santa Cruz de la Sierra especializada en impermeabilizantes, grifos y conexiones'
+    });
+    this.meta.updateTag({
+      name: 'keywords',
+      content: 'impermeabilizante viapol viqua plasbohn membranas goteras grifos Bolivia Santa Cruz'
+    });
   }
   ngOnInit(): void {
     /* this.ciudades = [
@@ -78,7 +90,6 @@ export class LocationsComponent implements OnInit {
       { nombre: 'Ciudad 2', locaciones: ['Locación A', 'Locación B', 'Locación C'] },
       { nombre: 'Ciudad 3', locaciones: ['Locación X', 'Locación Y', 'Locación Z'] },
     ]; */
-    console.log(this.ciudades);
 
   }
 }

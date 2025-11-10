@@ -16,7 +16,6 @@ export class DetalleComponent implements OnInit {
     public dialog: MatDialogRef<DetalleComponent>,
     public compartidos: CompartidosService
   ) {
-    console.log(this.compartidos.getProducto());
     this.producto = this.compartidos.getProducto();
   }
 

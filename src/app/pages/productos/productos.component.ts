@@ -4,6 +4,7 @@ import { CompartidosService, Producto } from '../../services/compartidos.service
 import { DetalleComponent } from '../../components/detalle/detalle.component';
 import { Observable } from 'rxjs';
 import { Router, RouterModule } from '@angular/router';
+import { Meta, Title } from '@angular/platform-browser';
 
 export interface DialogData {
   animal: 'panda' | 'unicorn' | 'lion';
@@ -22,9 +23,19 @@ export class ProductosComponent implements OnInit {
   constructor(
     private compartidos_service: CompartidosService,
     public dialog: MatDialog,
-    public router: Router
+    public router: Router,
+    private meta: Meta,
+    private title: Title, 
   ) {
-
+    this.title.setTitle('impermeabilizantes y grifos | Importadora JV');
+    this.meta.updateTag({
+      name: 'description',
+      content: 'Importadora JV es una empresa boliviana con sede en Santa Cruz de la Sierra especializada en impermeabilizantes, grifos y conexiones'
+    });
+    this.meta.updateTag({
+      name: 'keywords',
+      content: 'impermeabilizante viapol viqua plasbohn membranas goteras grifos Bolivia Santa Cruz'
+    });
   }
 
   ngOnInit(): void {
