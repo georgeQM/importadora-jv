@@ -6,11 +6,10 @@ import { ActivatedRoute, Router } from '@angular/router';
 import { Title, Meta } from '@angular/platform-browser';
 
 @Component({
-  selector: 'app-detalle-producto',
-  standalone: true,
-  imports: [CommonModule],
-  templateUrl: './detalle-producto.component.html',
-  styleUrl: './detalle-producto.component.css'
+    selector: 'app-detalle-producto',
+    imports: [CommonModule],
+    templateUrl: './detalle-producto.component.html',
+    styleUrl: './detalle-producto.component.css'
 })
 /* @NgModule({
 ...

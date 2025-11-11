@@ -4,9 +4,10 @@ import { CompartidosService } from '../../services/compartidos.service';
 
 
 @Component({
-  selector: 'app-detalle',
-  templateUrl: './detalle.component.html',
-  styleUrls: ['./detalle.component.css']
+    selector: 'app-detalle',
+    templateUrl: './detalle.component.html',
+    styleUrls: ['./detalle.component.css'],
+    standalone: false
 })
 export class DetalleComponent implements OnInit {
 
