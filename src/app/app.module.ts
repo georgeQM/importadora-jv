@@ -26,6 +26,7 @@ import { AboutComponent } from './pages/about/about.component';
 import { MatDialogModule, MAT_DIALOG_DEFAULT_OPTIONS } from '@angular/material/dialog';
 import { Overlay } from '@angular/cdk/overlay';
 import { DetalleComponent } from './components/detalle/detalle.component';
+import { provideAnalytics, getAnalytics } from '@angular/fire/analytics';
 
 @NgModule({
   declarations: [
