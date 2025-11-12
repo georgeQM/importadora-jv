@@ -10,7 +10,8 @@ import { Meta, Title } from '@angular/platform-browser';
     selector: 'app-locations',
     imports: [CommonModule],
     templateUrl: './locations.component.html',
-    styleUrl: './locations.component.css'
+    styleUrl: './locations.component.css',
+    standalone: true
 })
 export class LocationsComponent implements OnInit {
   public ciudades = [

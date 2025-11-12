@@ -9,7 +9,8 @@ import { Title, Meta } from '@angular/platform-browser';
     selector: 'app-detalle-producto',
     imports: [CommonModule],
     templateUrl: './detalle-producto.component.html',
-    styleUrl: './detalle-producto.component.css'
+    styleUrl: './detalle-producto.component.css',
+    standalone: true
 })
 /* @NgModule({
 ...

@@ -19,13 +19,14 @@ import { HomeComponent } from './pages/home/home.component';
 import { ProductosComponent } from './pages/productos/productos.component';
 
 import { CommonModule } from '@angular/common';  
-// import { BrowserModule } from '@angular/platform-browser';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import { MatIconModule } from '@angular/material/icon';
 import { AboutComponent } from './pages/about/about.component';
 import { MatDialogModule, MAT_DIALOG_DEFAULT_OPTIONS } from '@angular/material/dialog';
 import { Overlay } from '@angular/cdk/overlay';
 import { DetalleComponent } from './components/detalle/detalle.component';
+import { APP_ID } from '@angular/core';
+
 //import { provideAnalytics, getAnalytics } from '@angular/fire/analytics';
 
 @NgModule({
@@ -51,7 +52,8 @@ import { DetalleComponent } from './components/detalle/detalle.component';
   ],
   providers: [
     CompartidosService,
-    {provide: MAT_DIALOG_DEFAULT_OPTIONS, useValue: {hasBackdrop: false}},
+    { provide: APP_ID, useValue: 'importadorajvApp' },
+    { provide: MAT_DIALOG_DEFAULT_OPTIONS, useValue: { hasBackdrop: false } },
     provideClientHydration()
   ],
   bootstrap: [AppComponent]
