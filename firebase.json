@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "public": "dist/importadorajv-page",
+    "public": "dist/importadorajv-page/browser",
     "ignore": [
       "firebase.json",
       "**/.*",
