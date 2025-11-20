@@ -2,6 +2,8 @@ import { Component, OnInit } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Router, ActivatedRoute, ParamMap } from '@angular/router';
 import { CompartidosService } from '../../services/compartidos.service';
+import { CanonicalService } from '../../services/canonical.service';
+
 
 @Component({
     selector: 'app-header',
@@ -18,7 +20,8 @@ export class HeaderComponent implements OnInit {
     constructor(
         private compartidos_service: CompartidosService,
         private route: ActivatedRoute,
-        private router: Router
+        private router: Router,
+        private canonicalService: CanonicalService
     ) {
         
     }
@@ -36,6 +39,7 @@ export class HeaderComponent implements OnInit {
         this.compartidos_service.filtrarByIdCategoria(id);
         //} else {
         this.router.navigate(['/productos']);
+        this.canonicalService.createLink();
         //}
         //console.log('wtfs');
     }
@@ -54,5 +58,6 @@ export class HeaderComponent implements OnInit {
 
     goToProductos(){
         this.router.navigate(['/productos']);
+        this.canonicalService.createLink();
     }
 }

@@ -4,6 +4,7 @@ import { BrowserModule } from '@angular/platform-browser';
 import { CompartidosService, Producto } from 'src/app/services/compartidos.service';
 import { ActivatedRoute, Router } from '@angular/router';
 import { Title, Meta } from '@angular/platform-browser';
+import { CanonicalService } from '../../services/canonical.service';
 
 @Component({
     selector: 'app-detalle-producto',
@@ -23,7 +24,8 @@ export class DetalleProductoComponent implements OnInit {
     private route: ActivatedRoute,
     public router: Router,
     private title: Title, 
-    private meta: Meta
+    private meta: Meta,
+    private canonicalService: CanonicalService
   ){
     /* debugger;
     this.product = this.compartidos_service.getProducto();
@@ -57,6 +59,7 @@ export class DetalleProductoComponent implements OnInit {
     this.compartidos_service.setProducto(producto);
     let nombreRuta = this.compartidos_service.createRouteFromName(producto.nombre);
     this.router.navigate(["producto", nombreRuta]);
+    this.canonicalService.createLink();
     this.product = producto;
     this.relacionados = this.compartidos_service.getProductosRelacionadosByProducto(this.product);
     window.scrollTo(0, 0);

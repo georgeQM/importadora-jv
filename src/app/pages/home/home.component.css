@@ -2,3 +2,17 @@
     max-width: 100%;
     height: auto;
 }
+
+/* Hide carousel on phones (both portrait and landscape) */
+@media (max-width: 767px) {
+  #carouselBannerFade {
+    display: none !important;
+  }
+}
+
+/* Or hide only on very small screens (xs) */
+@media (max-width: 576px) {
+  #carouselBannerFade {
+    display: none !important;
+  }
+}

@@ -7,30 +7,30 @@
                 <h1 class="letraviqua">{{product.nombre | slice:0:100}}</h1>
             </div>
         </div> -->
-        <div class="row my-2" *ngIf="product !== undefined">
-            <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 vertical-center">
-                <img src={{product.foto}} width="100%" height="auto">
-            </div>
-            <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 vertical-center">
-                <div class="">
-                <h1 class="letraviqua mb-5">
-                    {{product.nombre | slice:0:100}}
-                    <img *ngIf="product.fichaTecnica != undefined" src="../../../assets/icons/pdf-icon.png"
-                    alt="icon"
-                    class="pointer"
-                    style="width:40px; height:40px; margin-left:10px; vertical-align:middle;"
-                    (click)="downloadFichaTecnica(product.fichaTecnica)">
-                </h1>
-                <span class="letranegra" [innerHTML]="product.descripcion">
-                </span>
+        @if(product !== undefined){
+            <div class="row my-2">
+                <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 vertical-center">
+                    <img src={{product.foto}} width="100%" height="auto">
                 </div>
+                <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 vertical-center">
+                    <div class="">
+                    <h1 class="letraviqua mb-5">
+                        {{product.nombre | slice:0:100}}
+                        <img *ngIf="product.fichaTecnica != undefined" src="../../../assets/icons/pdf-icon.png"
+                        alt="icon"
+                        class="pointer"
+                        style="width:40px; height:40px; margin-left:10px; vertical-align:middle;"
+                        (click)="downloadFichaTecnica(product.fichaTecnica)">
+                    </h1>
+                    <span class="letranegra" [innerHTML]="product.descripcion">
+                    </span>
+                    </div>
+                </div>
+                    <!-- <div class="tab-pane fade" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab">
+                        <h3 class="text-center text-uppercase border border-warning">Reviews</h3>  
+                    </div> -->
             </div>
-            
-                
-                <!-- <div class="tab-pane fade" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab">
-                    <h3 class="text-center text-uppercase border border-warning">Reviews</h3>  
-                </div> -->
-        </div>
+        }
         <div class="row my-2">
             <div class="col-3 col-sm-3 col-md-3 col-lg-3 col-xl-3">
             </div>
