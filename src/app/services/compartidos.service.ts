@@ -667,26 +667,40 @@ export class CompartidosService {
       descripcion: ''
     }, */
     {
-      nombre: 'Membrana Asfáltica Vitmanta Alumínio',
+      nombre: 'Torodin',
       foto: '../../assets/Fotos/Productos/Impermeabilizantes/impermeabilizante_3.jpg',
       id_categoria: ['1'],
       id_subcategoria: '',
       id_marca: '2',
       id : '42',
-      descripcion: '<b>DESCRIPCIÓN</b><br> Membrana asfáltica de 1,30 m2 de área, considerando sobreexposiciones y perdidas por recortes de detalle.<br><br> <b>INDICADA PARA</b><br>Alumínio: Áreas residenciales expuestas sin circulación.<br><br> <b>BENEFÍCIOS:</b><br> • Alta resistência <br> • Alta durabilidad <br> • Alta adherencia<br><br><b>RENDIMENTO APROXIMADO</b><br> • Rinde hasta 10 m2'
+      descripcion: 
+      `<b>DESCRIPCIÓN</b>
+      <br>
+      Membrana asfáltica de 1,30 m2 de área, considerando sobreexposiciones y perdidas por recortes de detalle.
+      Con grosores de 3mm y 4mm.
+      <br><br>
+      <b>INDICADA PARA</b>
+      <br>
+      Alumínio: Áreas residenciales expuestas sin circulación.<br><br> 
+      <b>BENEFÍCIOS:</b><br>
+      • Alta resistencia <br> 
+      • Alta durabilidad <br> 
+      • Alta adherencia<br><br>
+      <b>RENDIMENTO APROXIMADO</b>
+      <br> • Rinde hasta 10 m2`
     },
     {
-      nombre: 'Membrana Asfaltica Líquida Vedalage Negro',
+      nombre: 'Vedalage Negro',
       foto: '../../assets/Fotos/Productos/Impermeabilizantes/vedalagePreto.webp',
       id_categoria: ['1'],
       id_subcategoria: '',
       id_marca: '2',
       id : '43',
       fichaTecnica: '../../assets/Pdfs/25-10-Viapol-ficha-tecnica-vedalage-preto.pdf',
-      descripcion: '<b>DESCRIPCIÓN</b><br> Vedalage® Black es una manta líquida lista para usar a base de asfalto modificado con polímeros, lista para usar. Es un agente impermeabilizante que presenta excelentes características de elasticidad, flexibilidad y adherencia.<br><br> <b>BENEFICIOS</b><br> • Listo para usar;<br> • Fácil manejo y aplicación;<br> • Alta resistencia, elasticidad y flexibilidad;<br> • A base de agua, no es agresivo con el medio ambiente y se puede aplicar en interiores;<br> • Aplicación en frío, formando una membrana continua y sin costuras;<br> • Gran resistencia y durabilidad.<br><br> <b>USO</b><br> • Cubrir losas;<br> • Áreas frías (baño, cocina, balcón, balcón y área de lavado);<br> • Muros de contención (lado de tierra);<br> • Jardineras y babero;<br> • Saunas y cámaras frigoríficas;<br> • Canalones de hormigón;<br> • Paredes y suelos.'
+      descripcion: '<b>DESCRIPCIÓN</b><br> Vedalage® Black es una manta líquida lista para usar a base de asfalto modificado con polímeros. Es un agente impermeabilizante que presenta excelentes características de elasticidad, flexibilidad y adherencia.<br><br> <b>BENEFICIOS</b><br> • Listo para usar;<br> • Fácil manejo y aplicación;<br> • Alta resistencia, elasticidad y flexibilidad;<br> • A base de agua, no es agresivo con el medio ambiente y se puede aplicar en interiores;<br> • Aplicación en frío, formando una membrana continua y sin costuras;<br> • Gran resistencia y durabilidad.<br><br> <b>USO</b><br> • Cubrir losas;<br> • Áreas frías (baño, cocina, balcón, balcón y área de lavado);<br> • Muros de contención (lado de tierra);<br> • Jardineras y babero;<br> • Saunas y cámaras frigoríficas;<br> • Canalones de hormigón;<br> • Paredes y suelos.'
     },
     {
-      nombre: 'Membrana Asfaltica Color Alumínio Viaflex Fita Autoadesiva',
+      nombre: 'Membrana Asfaltica Autoadesiva Color Alumínio Viaflex Fita',
       foto: '../../assets/Fotos/Productos/Impermeabilizantes/impermeabilizante_1.webp',
       id_categoria: ['1'],
       id_subcategoria: '',
@@ -695,7 +709,7 @@ export class CompartidosService {
       descripcion: '<b>DESCRIPCIÓN</b><br> Viaflex Tape es una cinta impermeable autoadhesiva compuesta por una capa de adhesivo asfáltico, cubierta con una lámina de aluminio flexible y protegida por una película plástica. Material de fácil aplicación que brinda una solución inmediata para reparaciones, fugas e infiltraciones. <br><br> <b>BENEFICIOS</b><br> Aplicación rápida y sencilla. Impermeable y resistente al agua. Buena resistencia a la luz solar. Flexible. Adhesión a la mayoría de materiales utilizados en la construcción civil, como hormigón, mortero, ladrillos, tejas, aluminio, etc. No se necesitan herramientas especiales para la aplicación. <br><br> <b>USO</b><br> Azulejos (metálicos: fibrocemento y hormigón); Tapajuntas y canaletas de metal; Protección de tubería de PVC expuesta a la intemperie; Conductos de ventilación y aire acondicionado; Ángulos, furgonetas, carrocerías de maletero; Tienda de campaña; Cierre de superposiciones en un sistema encubierto. <br><br> <b>Tamaños:</b> 10cm, 15cm, 20cm, 30cm, 45cm, 94cm',
     },
     {
-      nombre: 'Membrana Asfaltica Color Teja Viaflex Fita Autoadesiva',
+      nombre: 'Membrana Asfaltica Autoadesiva Color Teja Viaflex Fita',
       foto: '../../assets/Fotos/Productos/Impermeabilizantes/impermeabilizante_2.png',
       id_categoria: ['1'],
       id_subcategoria: '',
@@ -1104,7 +1118,7 @@ export class CompartidosService {
       descripcion: '<b>DESCRIPCIÓN</b><br>Es una manta líquida de alto rendimiento lista para usar a base de resina acrílica pura, que ofrece alta elasticidad, flexibilidad y resistencia a la intemperie, además de la propiedad de reflejar la luz solar, brindando mayor confort térmico a los ambientes interiores.<br><br> <b>BENEFICIOS</b><br>• Resina acrílica pura no amarillea. <br>• Listo para usar y fácil de aplicar. <br>• Mayor rendimiento y durabilidad. <br>• Secado rápido <br>• Excelente adherencia al hormigón y mortero. <br>• Alta elasticidad y flexibilidad. <br>• Resistente a los rayos ultravioleta. <br><br> <b>USO</b><br> •Permite la colocación directa de revestimientos sin necesidad de protección mecánica. <br>• Losas de hormigón con o sin tráfico. <br>• marquesinas. <br>• Baldosas de fibrocemento. <br>• Bóvedas y cobertizos. <br>• vigas de hormigón. <br>• Canalones de hormigón o fibrocemento.'
     },
     {
-      nombre: 'Viapol Sella Grietas',
+      nombre: 'Sella Grietas',
       foto: '../../assets/Fotos/Productos/Impermeabilizantes/sellatrincas.webp',
       id_categoria: ['1'],
       id_subcategoria: '',
@@ -1131,6 +1145,226 @@ export class CompartidosService {
       id_marca: '2',
       id : '113',
       descripcion: '<b>DESCRIPCIÓN</b><br>Revestimiento base para tejados elaborado con film de polietileno y recubierto con film reflectante aluminio que proporciona una excelente protección impermeable y aislamiento térmico a las cubiertas de edificios.<br><br> <b>BENEFICIOS</b><br>• Proporciona un mecanismo de reflexión o retención del calor, reduciendo la temperatura de la zona en verano y manteniéndola caliente en invierno.<br>• Previene problemas indeseables de goteras e infiltraciones, generalmente provocados por el desgaste natural de las baldosas, fuertes vientos o problemas de pendientes.<br>• Inhibe la proliferación de hongos, insectos y roedores.<br>• Alta durabilidad;. <br><br> <b>USO</b><br>Tejados en General.'
+    },
+    {
+      nombre: 'Vandex Super',
+      foto: '../../assets/Fotos/Productos/Impermeabilizantes/vandexSuper.png',
+      id_categoria: ['1'],
+      id_subcategoria: '',
+      id_marca: '2',
+      id : '114',
+      descripcion: `<b>DESCRIPCIÓN</b><br>Es un impermeabilizante monocomponente cristalizante que se aplica como pintura sobre la superficie del hormigón. Interactúa con los productos de hidratación del cemento mediante un proceso de activación química con la humedad presente en la capilaridad, formando una matriz cristalina insoluble. Vandex® Super protege el sustrato de hormigón de presiones hídricas positivas y negativas, aguas subterráneas, aguas residuales domésticas, aguas salinas y algunos tipos de efluentes químicos.<br><br> <b>BENEFICIOS</b><br>
+• No tóxico, no altera la potabilidad del agua según la norma NSF 61.<br>
+• Resistencia hidrostática bajo presión positiva y negativa.<br>
+• Resistente a sustancias químicas.<br>
+• Propenso a la difusión de vapor.<br>
+• Permeabilidad reactiva por cristalización en presencia de agua.<br>
+• Fácil de usar gracias a su monocomponente.<br>
+• Sella grietas estáticas de hasta 0,4 mm.<br>
+<br><br>
+<b>USO</b><br>
+• Estructuras para plantas de tratamiento de aguas residuales (PTAR) y plantas de tratamiento de agua (PTAR)<br>
+• Cimentaciones y sótanos<br>
+• Túneles y obras subterráneas<br>
+• Presas y estructuras hidráulicas<br>
+• Drenaje<br>
+• Aparcamientos subterráneos<br>
+• Estructuras de contención de agua.`
+    },
+    {
+      nombre: 'Eucorepair Vandex',
+      foto: '../../assets/Fotos/Productos/Impermeabilizantes/eucorepair-vandex.png',
+      id_categoria: ['1'],
+      id_subcategoria: '',
+      id_marca: '2',
+      id : '115',
+      descripcion: `<b>DESCRIPCIÓN</b><br>Eucorepair Vandex es un mortero de reparación monocomponente, formulado con cemento Portland, fibras, áridos seleccionados, aditivos especiales y un agente cristalizante.<br><br> <b>BENEFICIOS</b><br>
+• Mortero con cristalizante incorporado<br>
+• Retracción compensada<br>
+• Aplicación manual o por proyección en seco<br>
+• Excelente adherencia a sustratos de hormigón<br>
+• Alta resistencia mecánica<br>
+• Aplicable en espesores de 10 mm a 125 mm.<br>
+• Mortero tixotrópico que permite su aplicación en superficies verticales y horizontales, fondos de losas y vigas.<br>
+<br>
+<b>USO</b><br>
+• Tratamiento de juntas de hormigón como solución de impermeabilización;<br>
+• Reparación de agujeros de tensores de encofrado;<br>
+• Reparaciones sin encofrado - Sistema "Dry Pack" (mortero seco);<br>
+• Reparación de juntas de hormigón con humedad;<br>
+• Reparación de hormigón disgregado y segregado.
+`
+    },
+    {
+      nombre: 'Eucon Vandex AM-10',
+      foto: '../../assets/Fotos/Productos/Impermeabilizantes/euconVandexAM10.jpeg',
+      id_categoria: ['1'],
+      id_subcategoria: '',
+      id_marca: '2',
+      id : '116',
+      descripcion: `<b>DESCRIPCIÓN</b><br>Eucon Vandex® AM-10 es un aditivo impermeabilizante que funciona por cristalización, especialmente formulado para interactuar con los intersticios capilares del hormigón, creando un sistema impermeabilizante que permanece permanentemente como parte de la matriz del hormigón. Eucon Vandex® AM-10 puede utilizarse en aplicaciones tanto en estructuras de hormigón elevadas como hundidas.<br><br> <b>BENEFICIOS</b><br>
+• Reduce o elimina la penetración de agua.<br>
+• Sin efectos adversos en la resistencia a la compresión.<br>
+• Mínimo efecto en la trabajabilidad del hormigón.<br>
+• Impermeabilización del hormigón en interiores y exteriores (presión negativa o positiva).<br>
+• Fácil de usar.<br>
+• Mejora la resistencia química del hormigón.<br>
+• Puede sellar fisuras estáticas de hasta 0,4 mm.<br>
+<br>
+<b>USO</b><br>
+• Estructuras de alcantarillado o tratamiento de aguas residuales.<br>
+• Cimentaciones y estructuras subterráneas.<br>
+• Túneles y obras subterráneas.<br>
+• Presas y estructuras hidráulicas.<br>
+• Drenaje.<br>
+• Garajes/estacionamientos subterráneos.<br>
+• Estructuras de contención de agua.<br>
+`
+    },
+    {
+      nombre: 'Mantex',
+      foto: '../../assets/Fotos/Productos/Impermeabilizantes/mantex.webp',
+      id_categoria: ['1'],
+      id_subcategoria: '',
+      id_marca: '2',
+      id : '117',
+      descripcion: `<b>DESCRIPCIÓN</b><br>Mantex es un tejido 100 % poliéster ligeramente impregnado con PVC o sin lejía. Desarrollado especialmente como agente estructurante y refuerzo para impermeabilizaciones moldeadas en obra, con el objetivo principal de aumentar la resistencia y prevenir la aparición de grietas mediante una distribución uniforme de la energía.
+<br><br> <b>BENEFICIOS</b><br>
+• Compatible con los principales productos impermeabilizantes flexibles del mercado;<br>
+• Resistencia a los álcalis gracias al recubrimiento de PVC;<br>
+• Ligero y flexible, lo que facilita su manejo y aplicación;<br>
+• Mayor estabilidad mecánica del sistema impermeabilizante;<br>
+• Resistente a la intemperie;<br>
+• Baja deformación. <br>
+<br> <b>USO</b><br>
+Se puede utilizar como refuerzo en la impermeabilización flexible de cemento, membranas líquidas y asfalto, en zonas de mayor tensión como desagües, juntas, esquinas, bordes o residuos, en general, en la impermeabilización de pizarras. Además, también se puede utilizar en el tratamiento de grietas y fisuras.`
+    },
+    {
+      nombre: 'Kiesey',
+      foto: '../../assets/Fotos/Productos/Impermeabilizantes/kiesey.webp',
+      id_categoria: ['1'],
+      id_subcategoria: '',
+      id_marca: '2',
+      id : '118',
+      descripcion: `<b>DESCRIPCIÓN</b><br>Impermeabilizante líquido a base de silicatos y resinas que, por efecto de cristalización, rellena la
+porosidad de las mamposterías de ladrillo macizo, bloqueando la humedad ascendente. Cuando
+aspergido en una superficie de hormigón a la vista, y limpia, el reacciona con los componentes
+químicos del hormigón para formar una sustancia capaz de sellar fisuras en la superficie de hormigón. <br><br> 
+<b>BENEFICIOS</b><br>
+• Recupera la condición de impermeabilidad de la base de la pared con la fundación;<br>
+• Como bloqueador de humedad ascendente, no requiere que las estructuras estén secas, pues
+el vehículo de penetración del producto es la propria agua;<br>
+• Sella las fisuras superficiales en la estructura de hormigón a la vista;<br>
+• Protege contra la entrada de agentes agresivos (cloruros y sulfatos).
+<br><br> <b>USO</b><br>
+Kiesey es utilizado como bloqueador de humedad ascendente en paredes de mampostería de ladrillo
+macizo. También en la protección de hormigón contra penetración de agua, sellando fisuras capilares.
+Observación: Para hormigón con más edad o carbonatado, es necesario la re-alcalinización del
+mismo.
+.`
+    },
+    {
+      nombre: 'Po 2',
+      foto: '../../assets/Fotos/Productos/Impermeabilizantes/PO2.webp',
+      id_categoria: ['1'],
+      id_subcategoria: '',
+      id_marca: '2',
+      id : '113',
+      descripcion: `<b>DESCRIPCIÓN</b><br>Pó® 2 – Cemento de grava ultrarrápido para el recubrimiento de torrentes de agua, que sirve como servicio preliminar para la posterior aplicación de morteros poliméricos Viaplus® 1000/Top o como componente del sistema de Tratamiento Especial Hey di.<br><br> <b>BENEFICIOS</b><br>
+• Producto libre de cloruros, por lo tanto, no provoca daños al acero de la estructura;<br>
+• Inicio de reacción entre 7 y 10 segundos y endurecimiento en hasta 90 segundos;<br>
+• Producto pronto para el uso, sin necesidad de incorporar otros componentes. <br><br> 
+<b>USO</b><br>
+• Taponamiento de chorros de agua y de infiltraciones en general que ocurren en función de la
+acción de la presión del agua de la napa freática;<br>
+• Utilizado en pozos de ascensores, túneles, galerías, subsuelos y otras estructuras bajo
+influencia de la napa freática;<br>
+• Puede ser utilizado en adicionado al cemento Portland actuando como acelerador de fragua.`
+    },
+    {
+      nombre: 'Viamix Expande Massa',
+      foto: '../../assets/Fotos/Productos/Impermeabilizantes/VIAMIX-EXPANSIVO.webp',
+      id_categoria: ['1'],
+      id_subcategoria: '',
+      id_marca: '2',
+      id : '113',
+      descripcion: `<b>DESCRIPCIÓN</b><br>VIAMIX Expande Massa es un aditivo en polvo para añadir a pastas de cemento, morteros y hormigones, confiriendo propiedades expansivas para compensar la retracción debida a la hidratación del cemento.<br><br> <b>BENEFICIOS</b><br>
+• Permite la expansión de la mezcla, adaptándola a las superficies de contacto;<br>
+• Compensa la retracción natural de los morteros de rejuntado mediante una expansión moderada;<br>
+• Previene la fisuración y aumenta la adherencia de la mezcla a las paredes de contacto;<br>
+• Gracias a sus propiedades plásticas, reduce la exudación y la segregación de la mezcla; <br><br> 
+<b>USO</b><br>
+• Morteros para el relleno de mampostería;<br>
+• Pastas y morteros para el relleno de huecos;<br>
+• Inyecciones de pasta de cemento en cimentaciones, cavidades y grietas en rocas;<br>`
+    },
+    {
+      nombre: 'Viaplus 7000',
+      foto: '../../assets/Fotos/Productos/Impermeabilizantes/Viaplus-7000.png',
+      id_categoria: ['1'],
+      id_subcategoria: '',
+      id_marca: '2',
+      id : '113',
+      descripcion: `<b>DESCRIPCIÓN</b><br>Revestimiento impermeabilizante, flexible, bicomponente a base de resinas elastoméricas y cemento
+con aditivos e incorporación de fibras sintéticas (polipropileno). Esta composición da como resultado
+una membrana de polímero modificado con cemento con excelentes características de resistencia,
+flexibilidad e impermeabilidad.<br><br> <b>BENEFICIOS</b><br>
+• Producto de fácil aplicación, con brocha o escoba de pelo;<br>
+• Excelente rendimiento de flexibilidad;<br>
+• Aplicado sobre superficies de hormigón, mampostería, mortero y cartón yeso ;<br>
+• No altera la potabilidad del agua, siendo atóxico e inodoro;<br>
+• Resistente a altas presiones hidrostáticas positivas;<br>
+• Permite la colocación directa de revestimientos sin necesidad de protección mecánica en el caso
+de baños, cocinas y lavanderías sin cupo;<br>
+• Por contener fibras sintéticas en su composición, es necesario utilizar malla de poliéster solo en
+las zonas que requieran refuerzo;<br>
+• Sigue los movimientos estructurales y fisuras previstos en las Normas Brasileñas. <br><br> 
+<b>USO</b><br>
+Indicado para la impermeabilización de áreas con presencia constante de agua o áreas
+permanentemente húmedas, tales como:<br><br>
+• Sistema dual con Viaplus 1000 o Viaplus Top y Viaplus 7000 para tanques de agua potable de
+hormigón apoyados o elevados;<br>
+• Sistema dual con Viaplus 1000 o Viaplus Top y Viaplus 7000 para Piscinas subterráneas de
+hormigón / Espejos de agua subterráneos;<br>
+• Paredes interiores de paneles de yeso ( placas de yeso ) ;<br>
+• Zonas húmedas y húmedas elevadas como baños, cocinas, lavanderías, áreas de servicio,
+barriles , sanitarios, etc .;<br>
+• Balcones apoyados, terrazas y porches gourmet cubiertos.`
+    },
+    {
+      nombre: 'Sella Juntas',
+      foto: '../../assets/Fotos/Productos/Impermeabilizantes/sellaJuntas.jpg',
+      id_categoria: ['1'],
+      id_subcategoria: '',
+      id_marca: '2',
+      id : '113',
+      descripcion: `<b>DESCRIPCIÓN</b><br>Sella Juntas PU 25 PLUS es un sellador de poliuretano monocomponente, flexible y de alta adherencia, desarrollado para sellar juntas de movimiento, construcción en seco y sellado general.<br><br> <b>BENEFICIOS</b><br>
+• Buena adherencia sin necesidad de imprimación;<br>
+
+• Buena resistencia a la intemperie;<br>
+
+• Alta estabilidad del color: no amarillea;<br>
+
+• Monocomponente y fácil de aplicar;<br>
+
+• Alta capacidad de movimiento;<br>
+
+• Buena resistencia a los rayos UV;<br>
+
+• Para uso en interiores y exteriores; <br><br> 
+<b>USO</b><br>
+• Juntas de dilatación en suelos y fachadas;<br>
+• Juntas de dilatación en elementos prefabricados de hormigón;<br>
+
+• Juntas frías y juntas perimetrales;<br>
+
+• Juntas de conexión en desagües y tuberías;<br>
+
+• Sellado de marcos metálicos, de madera y de ventanas;<br>
+
+• Tratamiento de grietas y fisuras;<br>
+
+• Sellado de canalones y tapajuntas;`
     },
   ];
 
