@@ -1269,7 +1269,7 @@ mismo.
       id_categoria: ['1'],
       id_subcategoria: '',
       id_marca: '2',
-      id : '113',
+      id : '119',
       descripcion: `<b>DESCRIPCIÓN</b><br>Pó® 2 – Cemento de grava ultrarrápido para el recubrimiento de torrentes de agua, que sirve como servicio preliminar para la posterior aplicación de morteros poliméricos Viaplus® 1000/Top o como componente del sistema de Tratamiento Especial Hey di.<br><br> <b>BENEFICIOS</b><br>
 • Producto libre de cloruros, por lo tanto, no provoca daños al acero de la estructura;<br>
 • Inicio de reacción entre 7 y 10 segundos y endurecimiento en hasta 90 segundos;<br>
@@ -1287,7 +1287,7 @@ influencia de la napa freática;<br>
       id_categoria: ['1'],
       id_subcategoria: '',
       id_marca: '2',
-      id : '113',
+      id : '120',
       descripcion: `<b>DESCRIPCIÓN</b><br>VIAMIX Expande Massa es un aditivo en polvo para añadir a pastas de cemento, morteros y hormigones, confiriendo propiedades expansivas para compensar la retracción debida a la hidratación del cemento.<br><br> <b>BENEFICIOS</b><br>
 • Permite la expansión de la mezcla, adaptándola a las superficies de contacto;<br>
 • Compensa la retracción natural de los morteros de rejuntado mediante una expansión moderada;<br>
@@ -1304,7 +1304,7 @@ influencia de la napa freática;<br>
       id_categoria: ['1'],
       id_subcategoria: '',
       id_marca: '2',
-      id : '113',
+      id : '121',
       descripcion: `<b>DESCRIPCIÓN</b><br>Revestimiento impermeabilizante, flexible, bicomponente a base de resinas elastoméricas y cemento
 con aditivos e incorporación de fibras sintéticas (polipropileno). Esta composición da como resultado
 una membrana de polímero modificado con cemento con excelentes características de resistencia,
@@ -1337,7 +1337,7 @@ barriles , sanitarios, etc .;<br>
       id_categoria: ['1'],
       id_subcategoria: '',
       id_marca: '2',
-      id : '113',
+      id : '122',
       descripcion: `<b>DESCRIPCIÓN</b><br>Sella Juntas PU 25 PLUS es un sellador de poliuretano monocomponente, flexible y de alta adherencia, desarrollado para sellar juntas de movimiento, construcción en seco y sellado general.<br><br> <b>BENEFICIOS</b><br>
 • Buena adherencia sin necesidad de imprimación;<br>
 
