@@ -37,7 +37,6 @@ export class DetalleProductoComponent implements OnInit {
    
   }
   ngOnInit(): void {
-    debugger;
     this.product = this.compartidos_service.getProducto();
     if(Object.keys(this.product).length === 0){
       const paramProductName = this.route.snapshot.paramMap.get('producto');

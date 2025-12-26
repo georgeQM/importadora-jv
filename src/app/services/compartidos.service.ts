@@ -673,6 +673,7 @@ export class CompartidosService {
       id_subcategoria: '',
       id_marca: '2',
       id : '42',
+      fichaTecnica: '../../assets/Pdfs/Torodin.pdf',
       descripcion: 
       `<b>DESCRIPCIÓN</b>
       <br>
@@ -706,6 +707,7 @@ export class CompartidosService {
       id_subcategoria: '',
       id_marca: '2',
       id : '44',
+      fichaTecnica: '../../assets/Pdfs/Membranas Asfálticas Autoadhesivas.pdf',
       descripcion: '<b>DESCRIPCIÓN</b><br> Viaflex Tape es una cinta impermeable autoadhesiva compuesta por una capa de adhesivo asfáltico, cubierta con una lámina de aluminio flexible y protegida por una película plástica. Material de fácil aplicación que brinda una solución inmediata para reparaciones, fugas e infiltraciones. <br><br> <b>BENEFICIOS</b><br> Aplicación rápida y sencilla. Impermeable y resistente al agua. Buena resistencia a la luz solar. Flexible. Adhesión a la mayoría de materiales utilizados en la construcción civil, como hormigón, mortero, ladrillos, tejas, aluminio, etc. No se necesitan herramientas especiales para la aplicación. <br><br> <b>USO</b><br> Azulejos (metálicos: fibrocemento y hormigón); Tapajuntas y canaletas de metal; Protección de tubería de PVC expuesta a la intemperie; Conductos de ventilación y aire acondicionado; Ángulos, furgonetas, carrocerías de maletero; Tienda de campaña; Cierre de superposiciones en un sistema encubierto. <br><br> <b>Tamaños:</b> 10cm, 15cm, 20cm, 30cm, 45cm, 94cm',
     },
     {
@@ -715,6 +717,7 @@ export class CompartidosService {
       id_subcategoria: '',
       id_marca: '2',
       id : '45',
+      fichaTecnica: '../../assets/Pdfs/Membranas Asfálticas Autoadhesivas.pdf',
       descripcion: '<b>DESCRIPCIÓN</b><br> Viaflex Tape es una cinta impermeable autoadhesiva compuesta por una capa de adhesivo asfáltico, cubierta con una lámina de aluminio flexible y protegida por una película plástica. Material de fácil aplicación que brinda una solución inmediata para reparaciones, fugas e infiltraciones. <br><br> <b>BENEFICIOS</b><br> Aplicación rápida y sencilla. Impermeable y resistente al agua. Buena resistencia a la luz solar. Flexible. Adhesión a la mayoría de materiales utilizados en la construcción civil, como hormigón, mortero, ladrillos, tejas, aluminio, etc. No se necesitan herramientas especiales para la aplicación. <br><br> <b>USO</b><br> Azulejos (metálicos: fibrocemento y hormigón); Tapajuntas y canaletas de metal; Protección de tubería de PVC expuesta a la intemperie; Conductos de ventilación y aire acondicionado; Ángulos, furgonetas, carrocerías de maletero; Tienda de campaña; Cierre de superposiciones en un sistema encubierto. <br><br> <b>Tamaños:</b> 10cm, 15cm, 20cm, 30cm, 45cm, 94cm',
     },
     {
@@ -1076,6 +1079,7 @@ export class CompartidosService {
       id_subcategoria: '',
       id_marca: '2',
       id : '106',
+      fichaTecnica: '../../assets/Pdfs/contra-humedad.pdf',
       descripcion: '<b>DESCRIPCIÓN</b><br> Aditivo mineral impermeabilizante que mezclado con mortero u hormigón, proporciona impermeabilización, actuando por hidrofobicidad de capilares.<br><br> <b>BENEFICIOS</b><br> Aplicación sencilla y sencilla; No cambia el tiempo de curado del mortero u hormigón; Eficiencia permanente. No pierde sus características con el tiempo.<br><br> <b>USO</b><br> Contra Humedad es un agente impermeabilizante hidrófugo que reacciona con el cemento bloqueando los capilares de la estructura, interrumpiendo así el desarrollo de humedad en áreas por debajo del nivel del suelo, tales como:<br> • Piscinas subterráneas;<br> • Sótanos;<br> • Pozos de ascensor;<br> • Cimientos y zapatas;<br> • Muro de contención;<br> • Recobos externos;<br> • Tanque de agua enterrado.'
     },
     {
@@ -1105,6 +1109,7 @@ export class CompartidosService {
       id_subcategoria: '',
       id_marca: '2',
       id : '109',
+      fichaTecnica: '../../assets/Pdfs/Viafix.pdf',
       descripcion: '<b>DESCRIPCIÓN</b><br>Emulsión adhesiva a base de resina especial (PVA) de alto rendimiento, compatible con cemento y cal, utilizada como promotor de adhesión para hormigón, morteros y losas, con excelentes propiedades de plasticidad.<br><br> <b>BENEFICIOS</b><br>• Proporciona una mayor adhesión a los morteros en varios sustratos, lo que permite su aplicación sobre hormigón liso <br>• Gran resistencia a la alcalinidad<br>• Permite una mejor conexión entre hormigones de diferentes edades y hormigones nuevos<br>• Proporciona morteros con gran plasticidad y resistencia mecánica al desgaste, impacto, permitiendo el acompañamiento de diferentes dilataciones de los materiales.'
     },
     {
@@ -1144,6 +1149,7 @@ export class CompartidosService {
       id_subcategoria: '',
       id_marca: '2',
       id : '113',
+      fichaTecnica: '../../assets/Pdfs/ft-viafoil.pdf',
       descripcion: '<b>DESCRIPCIÓN</b><br>Revestimiento base para tejados elaborado con film de polietileno y recubierto con film reflectante aluminio que proporciona una excelente protección impermeable y aislamiento térmico a las cubiertas de edificios.<br><br> <b>BENEFICIOS</b><br>• Proporciona un mecanismo de reflexión o retención del calor, reduciendo la temperatura de la zona en verano y manteniéndola caliente en invierno.<br>• Previene problemas indeseables de goteras e infiltraciones, generalmente provocados por el desgaste natural de las baldosas, fuertes vientos o problemas de pendientes.<br>• Inhibe la proliferación de hongos, insectos y roedores.<br>• Alta durabilidad;. <br><br> <b>USO</b><br>Tejados en General.'
     },
     {
@@ -1153,6 +1159,7 @@ export class CompartidosService {
       id_subcategoria: '',
       id_marca: '2',
       id : '114',
+      fichaTecnica: '../../assets/Pdfs/vandex-super-0206.pdf',
       descripcion: `<b>DESCRIPCIÓN</b><br>Es un impermeabilizante monocomponente cristalizante que se aplica como pintura sobre la superficie del hormigón. Interactúa con los productos de hidratación del cemento mediante un proceso de activación química con la humedad presente en la capilaridad, formando una matriz cristalina insoluble. Vandex® Super protege el sustrato de hormigón de presiones hídricas positivas y negativas, aguas subterráneas, aguas residuales domésticas, aguas salinas y algunos tipos de efluentes químicos.<br><br> <b>BENEFICIOS</b><br>
 • No tóxico, no altera la potabilidad del agua según la norma NSF 61.<br>
 • Resistencia hidrostática bajo presión positiva y negativa.<br>
@@ -1178,6 +1185,7 @@ export class CompartidosService {
       id_subcategoria: '',
       id_marca: '2',
       id : '115',
+      fichaTecnica: '../../assets/Pdfs/eucorepair-vandex-rev-02-30072024.pdf',
       descripcion: `<b>DESCRIPCIÓN</b><br>Eucorepair Vandex es un mortero de reparación monocomponente, formulado con cemento Portland, fibras, áridos seleccionados, aditivos especiales y un agente cristalizante.<br><br> <b>BENEFICIOS</b><br>
 • Mortero con cristalizante incorporado<br>
 • Retracción compensada<br>
@@ -1202,6 +1210,7 @@ export class CompartidosService {
       id_subcategoria: '',
       id_marca: '2',
       id : '116',
+      fichaTecnica: '../../assets/Pdfs/eucon-vandex-am-10-07-11-2019_inglês.pdf',
       descripcion: `<b>DESCRIPCIÓN</b><br>Eucon Vandex® AM-10 es un aditivo impermeabilizante que funciona por cristalización, especialmente formulado para interactuar con los intersticios capilares del hormigón, creando un sistema impermeabilizante que permanece permanentemente como parte de la matriz del hormigón. Eucon Vandex® AM-10 puede utilizarse en aplicaciones tanto en estructuras de hormigón elevadas como hundidas.<br><br> <b>BENEFICIOS</b><br>
 • Reduce o elimina la penetración de agua.<br>
 • Sin efectos adversos en la resistencia a la compresión.<br>
@@ -1228,6 +1237,7 @@ export class CompartidosService {
       id_subcategoria: '',
       id_marca: '2',
       id : '117',
+      fichaTecnica: '../../assets/Pdfs/Mantex.pdf',
       descripcion: `<b>DESCRIPCIÓN</b><br>Mantex es un tejido 100 % poliéster ligeramente impregnado con PVC o sin lejía. Desarrollado especialmente como agente estructurante y refuerzo para impermeabilizaciones moldeadas en obra, con el objetivo principal de aumentar la resistencia y prevenir la aparición de grietas mediante una distribución uniforme de la energía.
 <br><br> <b>BENEFICIOS</b><br>
 • Compatible con los principales productos impermeabilizantes flexibles del mercado;<br>
@@ -1246,6 +1256,7 @@ Se puede utilizar como refuerzo en la impermeabilización flexible de cemento, m
       id_subcategoria: '',
       id_marca: '2',
       id : '118',
+      fichaTecnica: '../../assets/Pdfs/kiesey-08-10-2019.pdf',
       descripcion: `<b>DESCRIPCIÓN</b><br>Impermeabilizante líquido a base de silicatos y resinas que, por efecto de cristalización, rellena la
 porosidad de las mamposterías de ladrillo macizo, bloqueando la humedad ascendente. Cuando
 aspergido en una superficie de hormigón a la vista, y limpia, el reacciona con los componentes
@@ -1270,6 +1281,7 @@ mismo.
       id_subcategoria: '',
       id_marca: '2',
       id : '119',
+      fichaTecnica: '../../assets/Pdfs/pó-2-14-01-2020.pdf',
       descripcion: `<b>DESCRIPCIÓN</b><br>Pó® 2 – Cemento de grava ultrarrápido para el recubrimiento de torrentes de agua, que sirve como servicio preliminar para la posterior aplicación de morteros poliméricos Viaplus® 1000/Top o como componente del sistema de Tratamiento Especial Hey di.<br><br> <b>BENEFICIOS</b><br>
 • Producto libre de cloruros, por lo tanto, no provoca daños al acero de la estructura;<br>
 • Inicio de reacción entre 7 y 10 segundos y endurecimiento en hasta 90 segundos;<br>
@@ -1288,6 +1300,7 @@ influencia de la napa freática;<br>
       id_subcategoria: '',
       id_marca: '2',
       id : '120',
+      fichaTecnica: '../../assets/Pdfs/viamix-expande-massa-07-03-2022.pdf',
       descripcion: `<b>DESCRIPCIÓN</b><br>VIAMIX Expande Massa es un aditivo en polvo para añadir a pastas de cemento, morteros y hormigones, confiriendo propiedades expansivas para compensar la retracción debida a la hidratación del cemento.<br><br> <b>BENEFICIOS</b><br>
 • Permite la expansión de la mezcla, adaptándola a las superficies de contacto;<br>
 • Compensa la retracción natural de los morteros de rejuntado mediante una expansión moderada;<br>
@@ -1305,6 +1318,7 @@ influencia de la napa freática;<br>
       id_subcategoria: '',
       id_marca: '2',
       id : '121',
+      fichaTecnica: '../../assets/Pdfs/viaplus-7000-04052023-nf.pdf',
       descripcion: `<b>DESCRIPCIÓN</b><br>Revestimiento impermeabilizante, flexible, bicomponente a base de resinas elastoméricas y cemento
 con aditivos e incorporación de fibras sintéticas (polipropileno). Esta composición da como resultado
 una membrana de polímero modificado con cemento con excelentes características de resistencia,
@@ -1641,13 +1655,16 @@ barriles , sanitarios, etc .;<br>
     let filtradosProdCat: Producto[];
 
     filtradosProd = this.PRODUCTOS.filter(x => (x.nombre.toUpperCase().includes(name.toUpperCase()) === true));//filter by product name
+    console.log(filtradosProd);
     let categoriasFiltradas = this.CATEGORIAS.filter(x => (x.nombre.toUpperCase().includes(name.toUpperCase()) === true));//filter categories by name
     for(let i = 0; i < categoriasFiltradas.length; i++){
       filtradosProdCat = this.getProductosByIdCategoria(categoriasFiltradas[i].id);//filter productos by category name
+      console.log(filtradosProdCat);
     }
     if(filtradosProdCat !== undefined){
       filtradosProdCat = filtradosProdCat.filter(prod => (filtradosProd.find(filt => prod.id === filt.id) == undefined)) //don't add same products
-      filtradosProd = this.concatObjectArray(filtradosProd, filtradosProdCat);
+      filtradosProd = this.concatObjectArray(filtradosProdCat, filtradosProd);
+      console.log(filtradosProd);
     }
 
     this.changeFiltrados.next(filtradosProd);
@@ -1708,7 +1725,6 @@ barriles , sanitarios, etc .;<br>
 
   public getProductosRelacionadosByProducto(producto: Producto){
     //categoria, nombre
-    debugger;
     let prodNombre: Producto[];
     let prodCategoria: Producto[];
     let relacionados: Producto[];
