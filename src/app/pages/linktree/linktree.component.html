@@ -1,0 +1,14 @@
+<section class="linktree-container">
+  <div class="profile">
+    <img src="../../../assets/Fotos/logo.png" width="220" height="70" alt="" class="logo-img" />
+  </div>
+
+  <div class="links-list">
+    @for (link of links; track link.label) {
+      <a [href]="link.url" target="_blank" rel="noopener" class="">
+        <i [class]="link.icon"></i>
+        <span>{{ link.label }}</span>
+      </a>
+    }
+  </div>
+</section>

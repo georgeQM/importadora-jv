@@ -7,5 +7,5 @@ import { Component } from '@angular/core';
   styleUrls: ['./privacy-policy.component.css']
 })
 export class PrivacyPolicyComponent {
-  lastUpdated = 'Septiembre 2025';
+  lastUpdated = 'Enero 2026';
 }
